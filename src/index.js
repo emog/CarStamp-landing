@@ -71,6 +71,14 @@ export default {
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     for (const [k, v] of Object.entries(SECURITY_HEADERS)) headers.set(k, v);
+    // Text answers name their charset, so crawlers and AI fetchers read the Bulgarian pages and llms.txt as
+    // UTF-8 even without the page's own <meta charset>.
+    const contentType = headers.get('Content-Type') || '';
+    if (/^(text\/|application\/(xml|json))/.test(contentType) && !/charset/i.test(contentType)) {
+      headers.set('Content-Type', contentType + '; charset=utf-8');
+    }
+    // The workers.dev preview address stays out of search indexes.
+    if (url.hostname.endsWith('.workers.dev')) headers.set('X-Robots-Tag', 'noindex');
     const cacheControl = cacheControlFor(url.pathname);
     if (cacheControl && response.status === 200) {
       headers.set('Cache-Control', cacheControl);
