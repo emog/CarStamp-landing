@@ -596,3 +596,15 @@ article.prose{container-type:inline-size}
   .get-card .store-stack .store-badge{margin:0}
   .get-card .also-android{text-align:center;white-space:normal}
 }
+
+/* The slim download strip inside long articles (get_inline): an aside, not a second ending. */
+.get-inline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:28px 0;padding:14px 18px;
+  background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:4px 12px 12px 4px}
+.get-inline .get-icon{width:40px;height:40px;border-radius:10px;flex:none}
+.get-inline p{margin:0;flex:1 1 15em;font-size:15.5px;line-height:1.45;color:var(--muted)}
+.get-inline p b{color:var(--ink)}
+.get-inline-badges{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.get-inline .store-badge img{height:40px}
+.get-inline .play-en img{width:153.6px;height:59.2px;margin:-9.6px}
+.get-inline .play-bg img{width:134.4px;height:52px;margin:-6px 0}
+@media (prefers-color-scheme:dark){.get-inline{background:#141A2C}}
