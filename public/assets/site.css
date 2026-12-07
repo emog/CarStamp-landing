@@ -494,7 +494,7 @@ code a{color:var(--acc-band)}
 .get-card .store-stack .also-android{margin:0}   /* inside .prose the paragraph margin left extra space below */
 .get-card + .get-card{margin-top:-20px}   /* two cards in a row (App Store, then Android) sit 16px apart */
 .prose a.store-badge{text-decoration:none;color:inherit}
-.post-list + .get-card{max-width:52em;margin:-36px 0 72px}
+.post-group + .get-card,.post-list + .get-card{max-width:52em;margin:-36px 0 72px}
 @media (prefers-color-scheme:dark){.get-card{background:#141A2C}}
 @media (max-width:600px){
   .get-card{grid-template-columns:auto minmax(0,1fr);padding:18px;gap:14px 16px}
@@ -508,10 +508,10 @@ code a{color:var(--acc-band)}
 /* The blog index: one card per post; the whole card opens it (the title's link covers the card). */
 .post-list{list-style:none;padding:0 0 72px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;max-width:52em}
 .post-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
-.post-card h2{font-family:var(--display);font-size:clamp(21px,2.2vw,26px);line-height:1.2;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
-.post-card h2 a{color:var(--ink);text-decoration:none}
-.post-card h2 a::after{content:"";position:absolute;inset:0;border-radius:18px}
-.post-card h2 a:focus-visible{outline:none}
+.post-card h2,.post-card h3{font-family:var(--display);font-size:clamp(21px,2.2vw,26px);line-height:1.2;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
+.post-card h2 a,.post-card h3 a{color:var(--ink);text-decoration:none}
+.post-card h2 a::after,.post-card h3 a::after{content:"";position:absolute;inset:0;border-radius:18px}
+.post-card h2 a:focus-visible,.post-card h3 a:focus-visible{outline:none}
 .post-card:has(a:focus-visible){outline:3px solid var(--acc);outline-offset:3px}
 .post-card:hover{border-color:var(--acc)}
 .post-card p{color:var(--muted);font-size:16px}
@@ -559,6 +559,9 @@ code a{color:var(--acc-band)}
 .closing-card .also-android a{color:#F3F1EC;text-decoration-color:rgba(243,241,236,.4);text-decoration-thickness:1px}
 .closing-card .also-android a:hover{text-decoration-color:#F3F1EC}
 .get-card .also-android{font-size:13px;white-space:nowrap}
+/* A long line under the badge (the Android card's "Also on iPhone, iPad, Mac...") wraps inside the badge's own
+   width instead of widening the badge column, which squeezed the card's title to a word a line beside the TOC. */
+@media (min-width:601px){.get-card .store-stack{max-width:17em}.get-card .also-android{white-space:normal}}
 @media (max-width:600px){.closing-card .also-android,.get-card .also-android{white-space:normal}}
 
 /* The Android privacy policy: a kicker over the title, the Play badge under the date, and on a phone the
@@ -574,4 +577,22 @@ code a{color:var(--acc-band)}
   .table-stack tr>:first-child{position:static;box-shadow:none;background:transparent;font-size:17px;font-weight:650;color:var(--ink);padding:10px 16px 4px}
   .table-stack td{border-bottom:0;padding:6px 16px}
   .table-stack td::before{content:attr(data-label);display:block;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:2px}
+}
+/* The note under every car tips article: general information, not advice. */
+.post-note{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.55;color:var(--muted);max-width:44em}
+.post-note strong{color:var(--ink);font-weight:600}
+/* The blog index: one section per topic. */
+.post-group h2{font-family:var(--display);font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em;margin:8px 0 16px}
+.post-group .post-list{padding-bottom:40px}
+.post-group:last-of-type .post-list{padding-bottom:72px}
+/* In an article column narrower than the card needs (beside the TOC on a small laptop or tablet), the card takes
+   its phone layout: icon and text, then the badge centered below. */
+article.prose{container-type:inline-size}
+@container (max-width:620px){
+  .get-card{grid-template-columns:auto minmax(0,1fr);padding:18px;gap:14px 16px}
+  .get-card .get-icon{width:48px;height:48px;border-radius:11px;align-self:start}
+  .get-card .store-badge,.get-card .store-stack{grid-column:1/-1;justify-self:center;margin:4px 0 0}
+  .get-card .store-stack{align-items:center;max-width:none}
+  .get-card .store-stack .store-badge{margin:0}
+  .get-card .also-android{text-align:center;white-space:normal}
 }

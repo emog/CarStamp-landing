@@ -57,15 +57,39 @@ Key facts:
 - [aCar за iPhone](https://carstamp.app/bg/blog/acar-for-iphone/): the aCar guide in Bulgarian
 - [Switching car log apps](https://carstamp.app/blog/switch-car-log-app/): how to import from Fuelio, Drivvo, Fuelly, aCar, Road Trip or any spreadsheet (CSV), app by app
 - [Смяна на приложението](https://carstamp.app/bg/blog/switch-car-log-app/): the switching guide in Bulgarian
-- [Winter car check before holiday driving](https://carstamp.app/blog/winter-car-check-holidays/): coolant, screenwash, oil, brake fluid, diesel and AdBlue, tires, battery and renewals before a winter trip, with a checklist
+- [Winter car check before holiday driving](https://carstamp.app/blog/winter-car-check-holidays/): coolant, washer fluid, oil, brake fluid, diesel and AdBlue, tires, battery and renewals before a winter trip, with a checklist
 - [Зимна проверка на автомобила](https://carstamp.app/bg/blog/winter-car-check-holidays/): the winter check in Bulgarian
-- [Car dashboard warning lights](https://carstamp.app/blog/dashboard-warning-lights/): what each warning light means by color, which mean stop now, which can wait for a garage
+- [Car dashboard warning lights](https://carstamp.app/blog/dashboard-warning-lights/): what each warning light means by color, which mean stop now, which can wait for a repair shop
 - [Контролните лампи на таблото](https://carstamp.app/bg/blog/dashboard-warning-lights/): the warning lights guide in Bulgarian
 - [Tire pressure in cold weather](https://carstamp.app/blog/tire-pressure-cold-weather/): how much pressure drops in the cold, why the warning light comes on, how to check and fill in winter
 - [Налягане в гумите през зимата](https://carstamp.app/bg/blog/tire-pressure-cold-weather/): the tire pressure guide in Bulgarian
 - [How to defrost a windshield fast](https://carstamp.app/blog/defrost-windshield-fast/): heater and A/C settings, homemade de-icer, what never to do, stopping inside fog
 - [Как бързо да размразите предното стъкло](https://carstamp.app/bg/blog/defrost-windshield-fast/): the defrosting guide in Bulgarian
-- [Blog](https://carstamp.app/blog/): guides and app comparisons
+- [Maintenance records and resale value](https://carstamp.app/blog/what-to-keep-when-selling-car/): which maintenance records, receipts, inspection history and papers to keep, filling gaps and handing them to a buyer, with a checklist
+- [Документите на автомобила при продажба](https://carstamp.app/bg/blog/what-to-keep-when-selling-car/): the selling records guide in Bulgarian
+- [How to sell a car privately](https://carstamp.app/blog/sell-car-privately-records/): the questions buyers ask and the record that answers each, safe test drives and payment, and the transfer paperwork in the U.S., Canada, Australia, the UK and Bulgaria
+- [Частна продажба на автомобил](https://carstamp.app/bg/blog/sell-car-privately-records/): the private sale guide in Bulgarian
+- [Find or rebuild a car's service history](https://carstamp.app/blog/build-service-history/): recovering maintenance records from dealers by VIN, inspection and title records, email and card statements, and starting a clean record
+- [Сервизна история по VIN](https://carstamp.app/bg/blog/build-service-history/): the service history guide in Bulgarian
+- [How often to change oil, brake fluid and coolant](https://carstamp.app/blog/oil-brake-fluid-coolant-intervals/): typical intervals in miles, km and years, severe service, oil life monitors, with a table
+- [Масло, спирачна течност и антифриз](https://carstamp.app/bg/blog/oil-brake-fluid-coolant-intervals/): the fluids guide in Bulgarian
+- [Timing belt or chain](https://carstamp.app/blog/timing-belt-or-chain/): how to tell which an engine has, belt intervals, interference engines, wet belts, chain stretch signs, checking a used car
+- [Ангренажен ремък или верига](https://carstamp.app/bg/blog/timing-belt-or-chain/): the timing belt guide in Bulgarian
+- [Car cost per mile](https://carstamp.app/blog/car-cost-per-mile/): the formula with depreciation, loan interest, fixed and running costs, worked examples in miles and km, IRS, CRA, ATO and AAA benchmarks
+- [Колко струва един километър](https://carstamp.app/bg/blog/car-cost-per-mile/): the cost per km guide in Bulgarian
+- [How to calculate fuel economy](https://carstamp.app/blog/calculate-fuel-economy/): the full-tank method, mpg, L/100 km and km/L formulas and conversions, why the dashboard differs, winter effects
+- [Реален разход на гориво](https://carstamp.app/bg/blog/calculate-fuel-economy/): the fuel economy guide in Bulgarian
+- [Winter tires: swap, storage and tread](https://carstamp.app/blog/winter-tires-swap-storage/): when to swap, where winter tires are required by law, the snowflake mark, storage, tread depth and tire age
+- [Зимни гуми](https://carstamp.app/bg/blog/winter-tires-swap-storage/): the winter tire guide in Bulgarian
+- [Car renewal checklist](https://carstamp.app/blog/yearly-car-checklist/): insurance, registration, inspection and road tax dates in the U.S., Canada, Australia, the UK and Bulgaria, what a lapse costs, how to budget
+- [Сроковете на автомобила: ГТП, гражданска, винетка, данък](https://carstamp.app/bg/blog/yearly-car-checklist/): the renewals guide in Bulgarian
+- [How much it costs to charge an EV](https://carstamp.app/blog/ev-charging-cost/): cost per kWh and per 100 miles or 100 km at home and in public, charging losses, solar, winter, plug-in hybrids, regulated Bulgarian prices
+- [Колко струват 100 км с електромобил](https://carstamp.app/bg/blog/ev-charging-cost/): the EV charging cost guide in Bulgarian
+- [EV vs gas car](https://carstamp.app/blog/ev-vs-gas-car/): an honest cost comparison: purchase, incentives, running cost per 100 miles, insurance, depreciation, battery wear, break-even examples, in the U.S., Canada, the UK and Bulgaria
+- [Електромобил или бензин](https://carstamp.app/bg/blog/ev-vs-gas-car/): the EV vs gas comparison in Bulgarian
+- [EV vs gas car maintenance](https://carstamp.app/blog/ev-vs-gas-car-maintenance/): item by item: what an EV skips, what it still needs, tires, brakes, the 12 V and high-voltage batteries, warranty, and the cost studies
+- [Поддръжка на електромобил](https://carstamp.app/bg/blog/ev-vs-gas-car-maintenance/): the EV maintenance comparison in Bulgarian
+- [Blog](https://carstamp.app/blog/): car maintenance, running costs, EVs, winter, renewals and selling guides, and app comparisons
 - [Press kit](https://carstamp.app/press/): facts, descriptions, prices, real screenshots and the app icon
 - [За медии](https://carstamp.app/bg/press/): the press kit in Bulgarian
 - [Блог](https://carstamp.app/bg/blog/): the blog in Bulgarian

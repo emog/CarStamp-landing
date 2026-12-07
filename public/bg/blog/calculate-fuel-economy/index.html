@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6820775330">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F4EF">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14204B">
+<title>Как да изчислите реалния разход на гориво на 100 км</title>
+<meta name="description" content="Заредете до пълно, карайте, заредете пак: литрите ÷ километрите × 100 са реалният разход. Защо бордовият компютър показва друго и как се превръщат mpg и км/л.">
+<link rel="canonical" href="https://carstamp.app/bg/blog/calculate-fuel-economy/">
+<link rel="alternate" hreflang="en" href="https://carstamp.app/blog/calculate-fuel-economy/">
+<link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/blog/calculate-fuel-economy/">
+<link rel="alternate" hreflang="x-default" href="https://carstamp.app/blog/calculate-fuel-economy/">
+<link rel="icon" href="/favicon.ico?v=seal" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=seal">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=seal">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=seal">
+<link rel="stylesheet" href="/assets/site.css?v=7e208ee0e4">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="og:site_name" content="CarStamp">
+<meta property="og:title" content="Реален разход на гориво: как да го изчислите на 100 км">
+<meta property="og:description" content="Заредете до пълно, карайте, заредете пак: литрите ÷ километрите × 100 са реалният разход. Защо бордовият компютър показва друго и как се превръщат mpg и км/л.">
+<meta property="og:url" content="https://carstamp.app/bg/blog/calculate-fuel-economy/">
+<meta property="og:image" content="https://carstamp.app/assets/og/blog-calculate-fuel-economy-bg.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Реален разход на гориво: как да го изчислите на 100 км (корица от блога на CarStamp)">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://carstamp.app/assets/og/blog-calculate-fuel-economy-bg.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://carstamp.app/bg/blog/calculate-fuel-economy/#article",
+      "headline": "Реален разход на гориво: как да го изчислите на 100 км",
+      "description": "Заредете до пълно, карайте, заредете пак: литрите ÷ километрите × 100 са реалният разход. Защо бордовият компютър показва друго и как се превръщат mpg и км/л.",
+      "inLanguage": "bg",
+      "url": "https://carstamp.app/bg/blog/calculate-fuel-economy/",
+      "mainEntityOfPage": "https://carstamp.app/bg/blog/calculate-fuel-economy/",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://carstamp.app/assets/og/blog-calculate-fuel-economy-bg.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "publisher": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/#blog"
+      },
+      "breadcrumb": {
+        "@id": "https://carstamp.app/bg/blog/calculate-fuel-economy/#breadcrumb"
+      },
+      "mentions": [
+        {
+          "@id": "https://carstamp.app/#app"
+        }
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "Изчисляване на разхода на гориво"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://carstamp.app/bg/blog/calculate-fuel-economy/#faq",
+      "inLanguage": "bg",
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/calculate-fuel-economy/#article"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как да изчисля реалния разход на гориво?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Заредете до първото изщракване на пистолета и запишете километража. Карайте, после заредете пак до изщракването. Разделете литрите от второто зареждане на изминатите километри и умножете по 100: 41,6 литра след 640 км са 6,5 л/100 км. За точна стойност сметнете средното от няколко резервоара."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как се превръщат л/100 км в км/л?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Разделете 100 на разхода в литри на 100 км. 6,5 л/100 км са 15,4 км/л, а 8 л/100 км са 12,5 км/л."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как да превърна mpg в литри на 100 км?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Разделете 235,21 на mpg, ако е по американски галони, или 282,48 на mpg, ако е по британски. 30 mpg по американски са 7,84 л/100 км, а 30 mpg по британски са 9,42 л/100 км."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Защо бордовият компютър показва по-малък разход?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Той не мери горивото, а го изчислява, и често показва малко по-оптимистична стойност. При тест на AAA от 2021 г. грешката е средно 2,3%, а при един автомобил компютърът показва с 6,4% по-нисък разход от истинския. Разликата може да е и по-голяма заради грешката на километража и начина на зареждане."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как да сметна разхода, ако не зареждам до пълно?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Съберете всички литри от един пълен резервоар до следващия, заедно с частичните зареждания, разделете ги на километрите между двата пълни резервоара и умножете по 100. От едно частично зареждане разход не може да се сметне, защото резервоарът не е бил пълен нито в началото, нито в края."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "С колко се увеличава разходът през зимата?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По данни на fueleconomy.gov бензиновият автомобил в града изминава с около 15% по-малко километри с литър при -7 °C, отколкото при 25 °C, а при къси разстояния с до 24% по-малко. При 6,5 л/100 км лете това са около 7,6 л/100 км в студа. При хибридите разликата е 30 до 34%."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://carstamp.app/bg/blog/calculate-fuel-economy/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CarStamp",
+          "item": "https://carstamp.app/bg/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://carstamp.app/bg/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Реален разход на гориво: как да го изчислите на 100 км",
+          "item": "https://carstamp.app/bg/blog/calculate-fuel-economy/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Към съдържанието</a>
+<div class="stage doc-stage">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/bg/" aria-label="CarStamp, начало"><img src="/assets/brand-icon.png?v=seal" width="30" height="30" alt="">CarStamp</a>
+    <nav class="links" aria-label="Основна навигация"><ul><li><a href="/bg/#features">Възможности</a></li><li><a href="/bg/#free">Безплатно и Pro</a></li><li><a href="/bg/blog/" aria-current="page">Блог</a></li><li><a href="/bg/support/">Помощ</a></li></ul></nav>
+    <nav class="lang" aria-label="Език"><a href="/blog/calculate-fuel-economy/" hreflang="en" lang="en">EN<span class="visually-hidden"> (English)</span></a><span aria-current="true" lang="bg">BG<span class="visually-hidden"> (Български)</span></span></nav>
+    <a class="pill" href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8">Изтеглете<span class="visually-hidden"> CarStamp от App Store</span></a>
+    <details class="menu"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Меню</span></summary>
+      <nav aria-label="Основна навигация"><ul><li><a href="/bg/#features">Възможности</a></li><li><a href="/bg/#free">Безплатно и Pro</a></li><li><a href="/bg/blog/" aria-current="page">Блог</a></li><li><a href="/bg/support/">Помощ</a></li></ul></nav></details>
+  </div>
+</header>
+<main id="main">
+<div class="doc-hero">
+  <div class="wrap">
+    
+    <h1>Реален разход на гориво: как да го изчислите на 100 км</h1>
+    <p class="lede">Бордовият компютър показва приблизителна стойност, а каталожният разход е мерен в лаборатория. Важното е колко гори вашият автомобил по пътищата, по които карате. За да разберете, ви трябват пълен резервоар, километражът и касовата бележка.</p>
+        <p class="doc-date"><time datetime="2026-12-08">8 декември 2026 г.</time> · Емил Георгиев, разработчикът на CarStamp</p>
+    
+  </div>
+</div>
+<div class="wrap doc-layout">
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">На тази страница</h2>
+    <ol>
+      <li><a href="#short-answer">Накратко</a></li>
+      <li><a href="#full-tank">Как се изчислява реалният разход на гориво?</a></li>
+      <li><a href="#formulas">Как се смята разходът на 100 км?</a></li>
+      <li><a href="#conversions">Как се превръщат mpg, л/100 км и км/л?</a></li>
+      <li><a href="#dashboard">Защо бордовият компютър показва друго?</a></li>
+      <li><a href="#partial-fills">Как да сметнете разхода, ако не зареждате до пълно?</a></li>
+      <li><a href="#winter">Защо разходът е <span class="nowrap">по-голям</span> през зимата?</a></li>
+      <li><a href="#checklist">Как да следите разхода</a></li>
+      <li><a href="#carstamp">Как CarStamp помага</a></li>
+      <li><a href="#questions">Въпроси за разхода на гориво</a></li>
+    </ol>
+  </nav>
+  <article class="prose">
+<h2 id="short-answer">Накратко</h2>
+<p>Заредете до пълно, до първото изщракване на пистолета, и запишете километража. Карайте, после заредете пак до първото изщракване. <strong>Заредените литри ÷ изминатите километри × 100 = разход в литри на 100 км.</strong> Пример: 640 км и после 41,6 литра до пълно дават <strong>6,5 л/100 км</strong> (15,4 км/л). Сметнете средното от няколко резервоара. През зимата разходът се вдига с около 15 до 20%, а при къси пътувания и повече.</p>
+<h2 id="full-tank">Как се изчислява реалният разход на гориво?</h2>
+<p>Методът „от пълен до пълен резервоар“ е <span class="nowrap">най-точният</span> без специални уреди. Колонката мери горивото много <span class="nowrap">по-точно</span> от всеки датчик в автомобила.</p>
+<ol><li><strong>Заредете до пълно</strong>, докато пистолетът изщрака за първи път. Не доливайте след това. Колко ще влезе след това, е различно всеки път, а разликата отива право в сметката.</li><li><strong>Запишете километража</strong> или нулирайте дневния брояч.</li><li><strong>Карайте както обикновено</strong>, <span class="nowrap">най-добре</span> докато резервоарът се изпразни поне наполовина. Колкото повече километри, толкова <span class="nowrap">по-малко</span> тежи разликата в изщракването.</li><li><strong>Заредете пак до пълно</strong>, по възможност на същата бензиностанция и същата колонка. Всеки пистолет спира малко различно.</li><li><strong>Запишете изминатите километри</strong> от предишното зареждане и <strong>литрите</strong> от касовата бележка.</li><li><strong>Сметнете:</strong> литри ÷ километри × 100.</li></ol>
+<p>При второто зареждане наливате точно толкова, колкото автомобилът е изгорил между двете. Затова в сметката влизат литрите от второто зареждане, а първото само дава началото.</p>
+<p>Един резервоар не казва много. Резервоар по магистрала и резервоар из града може да се различават с 30%. <strong>Сметнете средното за няколко резервоара</strong> или за <span class="nowrap">месец-два</span>: всички литри ÷ всички километри × 100, а не средното от отделните резултати.</p>
+<h2 id="formulas">Как се смята разходът на 100 км?</h2>
+<p>Разходът на 100 км е литрите ÷ километрите × 100: 41,6 литра за 640 км са 6,5 л/100 км. Километрите на литър са километрите ÷ литрите, а mpg са милите ÷ галоните, винаги за един и същ участък:</p>
+<ul><li><strong>л/100 км</strong> = литри ÷ километри × 100</li><li><strong>км/л</strong> = километри ÷ литри</li><li><strong>mpg (САЩ)</strong> = мили ÷ американски галони</li><li><strong>mpg (Великобритания)</strong> = мили ÷ британски галони</li></ul>
+<p>Пример от пълен до пълен резервоар: 640 км, после 41,6 литра до пълно. 41,6 ÷ 640 × 100 = <strong>6,5 л/100 км</strong>, а 640 ÷ 41,6 = <strong>15,4 км/л</strong>.</p>
+<p>Внимавайте, когато сравнявате. При литрите на 100 км <span class="nowrap">по-малкото</span> число е <span class="nowrap">по-добре</span>: спад от 8 на 6 л/100 км е добра новина. При км/л и mpg е обратното, <span class="nowrap">по-голямото</span> число е <span class="nowrap">по-добре</span>.</p>
+<h2 id="conversions">Как се превръщат mpg, л/100 км и км/л?</h2>
+<p>Ще ви потрябва, ако четете американски или британски тестове или карате автомобил, внесен от САЩ. Американският галон е 3,785 литра, британският е 4,546 литра. Затова при един и същ автомобил mpg по британски галони излиза <strong>с около 20% повече</strong>, отколкото по американски. Проверете за кой галон става дума, преди да сравнявате.</p>
+<ul><li><strong>л/100 км = 235,21 ÷ mpg (САЩ)</strong></li><li><strong>л/100 км = 282,48 ÷ mpg (Великобритания)</strong></li><li><strong>mpg (Великобритания) = mpg (САЩ) × 1,201</strong></li><li><strong>км/л = 100 ÷ л/100 км</strong></li><li><strong>км/л = mpg (САЩ) × 0,4251</strong> или mpg (Великобритания) × 0,3540</li></ul>
+<p>Формулата работи и в двете посоки: 235,21 ÷ 7,84 л/100 км = 30 mpg (САЩ).</p>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="conversions"><table><caption class="visually-hidden">Как се превръщат mpg, л/100 км и км/л?</caption><thead><tr><th scope="col">mpg (САЩ)</th><th scope="col">mpg (Великобритания)</th><th scope="col">л/100 км</th><th scope="col">км/л</th></tr></thead><tbody><tr><th scope="row">20</th><td data-label="mpg (Великобритания)">24,0</td><td data-label="л/100 км">11,8</td><td data-label="км/л">8,5</td></tr><tr><th scope="row">25</th><td data-label="mpg (Великобритания)">30,0</td><td data-label="л/100 км">9,4</td><td data-label="км/л">10,6</td></tr><tr><th scope="row">30</th><td data-label="mpg (Великобритания)">36,0</td><td data-label="л/100 км">7,8</td><td data-label="км/л">12,8</td></tr><tr><th scope="row">35</th><td data-label="mpg (Великобритания)">42,0</td><td data-label="л/100 км">6,7</td><td data-label="км/л">14,9</td></tr><tr><th scope="row">40</th><td data-label="mpg (Великобритания)">48,0</td><td data-label="л/100 км">5,9</td><td data-label="км/л">17,0</td></tr><tr><th scope="row">50</th><td data-label="mpg (Великобритания)">60,0</td><td data-label="л/100 км">4,7</td><td data-label="км/л">21,3</td></tr></tbody></table></div>
+<p>У нас и в почти цяла Европа се смята в литри на 100 км. В САЩ и Великобритания се смята в mpg, но с различни галони, а в Япония, Индия и голяма част от Латинска Америка - в км/л.</p>
+<h2 id="dashboard">Защо бордовият компютър показва друго?</h2>
+<p>Бордовият компютър не мери горивото. Той го изчислява по това колко дълго са отворени дюзите, а тази сметка се разминава с реалността. При <a href="https://newsroom.aaa.com/wp-content/uploads/2021/07/Accuracy-of-In-Dash-Fuel-Economy-Displays-Fact-Sheet-FINAL-7-12-21.pdf">тест на AAA от 2021 г.</a> на стенд компютрите грешат средно с 2,3%. <span class="nowrap">Най-неточният</span> показал с 6,4% <span class="nowrap">по-нисък</span> разход от истинския. Ако автомобилът реално гори 7 литра, такъв компютър ще покаже около 6,6.</p>
+<p>Има и други причини вашата сметка и таблото да се разминават:</p>
+<ul><li><strong>Километражът:</strong> грешка от няколко процента е нормална, а друг размер гуми (зимен комплект, износени гуми) я променя.</li><li><strong>Кога е нулиран:</strong> средният разход на таблото може да е за месеци, а вашата сметка е за един резервоар.</li><li><strong>Самото зареждане:</strong> малко повече или <span class="nowrap">по-малко</span> гориво при изщракването променя резултата за един резервоар.</li></ul>
+<p>Каталожният разход е съвсем друго нещо. Цифрата по WLTP идва от стандартен цикъл в лаборатория, а не от вашия път до работа. Тя е добра, за да сравнявате автомобили. Истинският разход на вашия автомобил е този, който сметнете сами.</p>
+<h2 id="partial-fills">Как да сметнете разхода, ако не зареждате до пълно?</h2>
+<p>Пак можете да сметнете точно, стига да записвате всяко зареждане. Съберете <strong>всички литри от последния пълен резервоар насам</strong>, заедно с частичните зареждания, и ги разделете на километрите до следващия пълен резервоар.</p>
+<p>Пример: зареждате до пълно на 50 000 км. На 50 300 км наливате 19 литра, без да пълните. На 50 830 км зареждате до изщракване и влизат 34,6 литра.</p>
+<p><strong>(19 + 34,6) ÷ (50 830 − 50 000) × 100 = 53,6 литра за 830 км = 6,46 л/100 км</strong></p>
+<p>Не смятайте разход само от частично зареждане. 19 литра след 300 км не казват нищо, защото резервоарът не е бил пълен нито в началото, нито в края. А ако пропуснете да запишете едно зареждане, разходът за този участък ще излезе много <span class="nowrap">по-нисък</span> от истинския. Тогава не смятайте този участък и започнете отначало от следващия пълен резервоар.</p>
+<h2 id="winter">Защо разходът е <span class="nowrap">по-голям</span> през зимата?</h2>
+<p>По данни на Министерството на енергетиката на САЩ (<a href="https://www.fueleconomy.gov/feg/coldweather.shtml">fueleconomy.gov</a>) бензиновият автомобил в града изминава <strong>с около 15% <span class="nowrap">по-малко</span> километри с литър при -7 °C, отколкото при 25 °C</strong>. При къси пътувания от 5 до 6 км разликата стига <strong>до 24%</strong>. При хибридите разликата е 30 до 34%. Причините:</p>
+<ul><li>Студеното масло и другите течности увеличават триенето, а двигателят загрява <span class="nowrap">по-бавно</span>. <span class="nowrap">Най-тежко</span> е при късите пътувания.</li><li>Подгревът на седалките, обдухването и вентилаторите харчат енергия. Загряването на място гори гориво, без автомобилът да мръдне.</li><li>Студеният въздух е <span class="nowrap">по-плътен</span> и съпротивлението по магистралата расте.</li><li>Налягането в гумите пада в студа и те се търкалят <span class="nowrap">по-тежко</span>. С колко и защо, вижте в статията за <a href="/bg/blog/tire-pressure-cold-weather/">налягането в гумите през зимата</a>.</li><li>Зимното гориво има малко <span class="nowrap">по-ниска</span> енергийна стойност.</li></ul>
+<p>В цифри: автомобил, който лете гори 6,5 л/100 км, в студен ден може да стигне около 7,6 л/100 км (13,1 км/л), а при къси разстояния около 8,5. Сравнявайте зимните резервоари с миналата зима, не с юли. Колко ви струва километърът, когато към горивото добавите и всичко останало, вижте в статията <a href="/bg/blog/car-cost-per-mile/">колко струва един километър с автомобила</a>.</p>
+<h2 id="checklist">Как да следите разхода</h2>
+<ol><li>Зареждайте до първото изщракване, по възможност на същата бензиностанция и колонка.</li><li>Записвайте всяко зареждане: дата, километраж, литри и цена. Отбележете дали резервоарът е пълен.</li><li>Смятайте разхода само от пълен до пълен резервоар, с частичните зареждания между тях.</li><li>Съдете за автомобила по средното от няколко резервоара, не по един.</li><li>Сравнявайте сходни условия: зима със зима, магистрала с магистрала.</li><li>Ако един резервоар излезе много <span class="nowrap">по-зле</span> без видима причина, проверете налягането в гумите, дали някоя спирачка не заяжда и дали на таблото не свети лампа.</li></ol>
+<p><strong>Искате разходът да се смята сам при всяко зареждане?</strong> CarStamp изчислява разхода от пълен до пълен резервоар, безплатно за един автомобил: <a href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8">App Store</a> или <a href="https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp&amp;hl=bg&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dblog">Google Play</a>.</p>
+<h2 id="carstamp">Как CarStamp помага</h2>
+<p>CarStamp е мое приложение; имайте това предвид, докато четете тази част.</p>
+<p><strong>CarStamp</strong> е личен дневник на автомобила за iPhone, iPad, Mac, Apple Vision Pro и Android. При всяко зареждане въвеждате километража, литрите и цената, а при пълно зареждане включвате „Пълен резервоар“. Приложението смята разхода от един пълен резервоар до следващия, с частичните зареждания между тях, в л/100 км с км/л до него (или в mpg, ако автомобилът е в мили). Безплатните „Анализи“ показват средния разход с <span class="nowrap">най-добрия</span>, <span class="nowrap">най-лошия</span> и последния резервоар, колко харчите за гориво на 100 км и средната цена, която плащате. С Pro „Подробности за горивото“ добавят разхода на всеки резервоар, цените във времето и бензиностанциите, на които зареждате.</p>
+<p>CarStamp е безплатно за един автомобил, без акаунт: <a href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8">изтеглете го от App Store</a> или от <a href="https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp&amp;hl=bg&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dblog">Google Play</a>. Вижте какво е безплатно за <a href="/bg/#free">iPhone, iPad и Mac</a> и за <a href="/bg/android/#free">Android</a>.</p>
+<h2 id="questions">Въпроси за разхода на гориво</h2>
+<h3>Как да изчисля реалния разход на гориво?</h3>
+<p>Заредете до първото изщракване на пистолета и запишете километража. Карайте, после заредете пак до изщракването. Разделете литрите от второто зареждане на изминатите километри и умножете по 100: 41,6 литра след 640 км са 6,5 л/100 км. За точна стойност сметнете средното от няколко резервоара.</p>
+<h3>Как се превръщат л/100 км в км/л?</h3>
+<p>Разделете 100 на разхода в литри на 100 км. 6,5 л/100 км са 15,4 км/л, а 8 л/100 км са 12,5 км/л.</p>
+<h3>Как да превърна mpg в литри на 100 км?</h3>
+<p>Разделете 235,21 на mpg, ако е по американски галони, или 282,48 на mpg, ако е по британски. 30 mpg по американски са 7,84 л/100 км, а 30 mpg по британски са 9,42 л/100 км.</p>
+<h3>Защо бордовият компютър показва <span class="nowrap">по-малък</span> разход?</h3>
+<p>Той не мери горивото, а го изчислява, и често показва малко <span class="nowrap">по-оптимистична</span> стойност. При тест на AAA от 2021 г. грешката е средно 2,3%, а при един автомобил компютърът показва с 6,4% <span class="nowrap">по-нисък</span> разход от истинския. Разликата може да е и <span class="nowrap">по-голяма</span> заради грешката на километража и начина на зареждане.</p>
+<h3>Как да сметна разхода, ако не зареждам до пълно?</h3>
+<p>Съберете всички литри от един пълен резервоар до следващия, заедно с частичните зареждания, разделете ги на километрите между двата пълни резервоара и умножете по 100. От едно частично зареждане разход не може да се сметне, защото резервоарът не е бил пълен нито в началото, нито в края.</p>
+<h3>С колко се увеличава разходът през зимата?</h3>
+<p>По данни на fueleconomy.gov бензиновият автомобил в града изминава с около 15% <span class="nowrap">по-малко</span> километри с литър при -7 °C, отколкото при 25 °C, а при къси разстояния с до 24% <span class="nowrap">по-малко</span>. При 6,5 л/100 км лете това са около 7,6 л/100 км в студа. При хибридите разликата е 30 до 34%.</p>
+<p class="post-note"><strong>Обща информация, а не съвет.</strong> Проверено по източниците в статията към датата <span class="nowrap">най-горе</span>. Законите, цените и сервизните интервали се променят и са различни според държавата и автомобила, затова преди да предприемете нещо, проверете ръководството на автомобила, официалния източник или попитайте механик.</p>
+<aside data-nosnippet class="get-card" aria-label="CarStamp е в App Store."><img class="get-icon" src="/apple-touch-icon.png?v=seal" width="56" height="56" alt="" loading="lazy"><div><p class="get-title">CarStamp е в App Store.</p><p class="get-line">Безплатно за един автомобил, без акаунт и без реклами. <a href="/bg/#free">Какво е безплатно</a></p></div><div class="store-stack"><a class="store-badge" href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8" rel="noopener"><img src="/assets/appstore-badge-bg.svg" width="150" height="50" alt="Изтеглете от App Store"></a><p class="also-android">Има и за Android: <a href="https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp&amp;hl=bg&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dblog" rel="noopener">Google Play</a></p></div></aside>
+<aside data-nosnippet class="get-card" aria-label="CarStamp е в Google Play."><img class="get-icon" src="/apple-touch-icon.png?v=seal" width="56" height="56" alt="" loading="lazy"><div><p class="get-title">CarStamp е в Google Play.</p><p class="get-line">За телефони и таблети с Android. Безплатно за един автомобил. <a href="/bg/android/">CarStamp за Android</a></p></div><div class="store-stack"><a class="store-badge play-badge play-bg" href="https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp&amp;hl=bg&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dblog" rel="noopener"><img src="/assets/googleplay-badge-bg.png" width="168" height="65" alt="Изтеглете от Google Play"></a><p class="also-android">Има и за <a href="/bg/">iPhone, iPad, Mac и Apple Vision Pro</a>: <a href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8" rel="noopener">App Store</a></p></div></aside>
+  </article>
+</div>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/bg/" aria-label="CarStamp, начало"><img src="/assets/brand-icon.png?v=seal" width="30" height="30" alt="">CarStamp</a>
+      <nav aria-label="Сайт"><ul><li><a href="/bg/#features">Възможности</a></li><li><a href="/bg/#free">Безплатно и Pro</a></li><li><a href="/bg/#faq">Въпроси</a></li><li><a href="/bg/blog/">Блог</a></li><li><a href="/bg/support/">Помощ</a></li><li><a href="/bg/press/">За медиите</a></li><li><a href="/bg/privacy/">Поверителност</a></li><li><a href="/bg/privacy/android/">Поверителност (Android)</a></li><li><a href="/bg/android/">CarStamp за Android</a></li><li><a href="/llms.txt" type="text/plain">llms.txt</a></li></ul></nav>
+      <nav class="lang" aria-label="Език (долу)"><a href="/blog/calculate-fuel-economy/" hreflang="en" lang="en">EN<span class="visually-hidden"> (English)</span></a><span aria-current="true" lang="bg">BG<span class="visually-hidden"> (Български)</span></span></nav>
+    </div>
+    <p>CarStamp е създадено от независим разработчик. Сайтът не използва бисквитки, нито статистика за посещенията, и не зарежда нищо от други сайтове.</p><p>Apple, логото на Apple, App Store, iCloud, iPhone, iPad, Mac и Apple Vision Pro са търговски марки на Apple Inc., регистрирани в САЩ и в други държави и региони. Google Play е търговска марка на Google LLC. Имената на другите приложения са търговски марки на съответните им притежатели.</p><p>© 2026 Емил Георгиев</p>
+  </div>
+</footer>
+</body>
+</html>
