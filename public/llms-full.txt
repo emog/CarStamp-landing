@@ -32,7 +32,7 @@ Whatever is free stays free. Free limits may go up later, never down.
 Your car and its records:
 - One active car. Sold cars do not count toward the limit.
 - Unlimited records of every kind: fuel and charging, services with parts and labor, expenses, mileage updates.
-- Recurring costs (insurance, a lease, parking) added automatically on their day, and Repeat on any expense.
+- Recurring costs (insurance, a lease, parking) added automatically on their day, and Repeat on an expense, with an optional reminder before each payment. When the price changes, the new amount applies from a chosen day and earlier payments keep theirs.
 - Notes on everything.
 - Several fuels per car, for example gasoline and LPG in one car, with fuel use worked out for each fuel (gasoline, diesel, LPG, CNG, hydrogen, electric, plug-in hybrid), and any currency, including the Bulgarian lev to euro conversion.
 
