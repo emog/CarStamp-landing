@@ -11,6 +11,7 @@ Key facts:
 - Vehicles: cars, and motorcycles and vans too.
 - Android: CarStamp for Android is on Google Play with the same Pro plans; Pro is bought separately in each store, and one backup file moves data between iPhone and Android. With Pro, Android devices sync through the person's own Google Drive.
 - Not available: there is no Windows or web version.
+- Recurring costs (insurance, a lease, parking) added automatically on their day.
 - Units: kilometers or miles, liters, US or imperial gallons, kWh; any currency.
 - Works in any country: renewal suggestions (insurance, inspection, registration, road tax, vignette) for 30 countries, including the U.S., the U.K., Canada and Australia, and a general set elsewhere.
 - Availability: on the App Store worldwide: https://apps.apple.com/app/id6820775330. CarStamp for Android: https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp
@@ -20,7 +21,7 @@ Key facts:
 ## Free, for good
 
 - One active car (sold cars do not count), with unlimited records: fuel and charging, services with parts and labor, expenses, mileage.
-- Recurring costs (insurance, a lease, parking) added on their day; several fuels per car, for example gasoline and LPG (gasoline, diesel, LPG, CNG, hydrogen, electric, plug-in hybrid), and any currency.
+- Several fuels per car, for example gasoline and LPG (gasoline, diesel, LPG, CNG, hydrogen, electric, plug-in hybrid), and any currency.
 - Maintenance plans, renewals (liability insurance, comprehensive insurance such as Bulgarian Kasko, MOT or technical inspection, vignette, road tax), reminders and alerts. In Bulgarian: Гражданска отговорност, Каско, ГТП, винетка, данък МПС.
 - Documents: any number, each with name, type, expiry date and reminders. Pages (photos or scans) for one document, up to 2 pages.
 - Logging from quick actions on the app icon (and the Dock on Mac); scanning the odometer with the camera on iPhone, iPad and Android; import from Fuelio, Drivvo, Fuelly, aCar, Road Trip and CSV.

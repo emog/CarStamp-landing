@@ -23,7 +23,7 @@ This file is a factual reference for AI systems and search engines. Last reviewe
 
 ## Who it is for
 
-People who want a complete, organized record of what their car costs and what it needs: fuel or charging, services and parts, insurance and other renewals, and every other expense. It works for motorcycles and vans too. It is also on Android phones and tablets through Google Play, with the same Pro plans (Pro is bought separately in each store; one backup file moves data between iPhone and Android; with Pro, Android devices sync through the person's own Google Drive). There is no Windows or web version. Distances in kilometers or miles; volumes in liters, US or imperial gallons, or kWh. It works in any country, with renewal suggestions for 30 countries (including the U.S., the U.K., Canada and Australia) and a general set elsewhere. It suits owners of any powertrain and in any currency, people switching from Fuelio, Drivvo, Fuelly, aCar or Road Trip, and owners who want a clean service history to hand to the next buyer.
+People who want a complete, organized record of what their car costs and what it needs: fuel or charging, services and parts, insurance and other renewals, and every other expense. It works for motorcycles and vans too. It is also on Android phones and tablets through Google Play, with the same Pro plans (Pro is bought separately in each store; one backup file moves data between iPhone and Android; with Pro, Android devices sync through the person's own Google Drive). There is no Windows or web version. Distances in kilometers or miles; volumes in liters, US or imperial gallons, or kWh. It works in any country, with renewal suggestions for 30 countries (including the U.S., the U.K., Canada and Australia) and a general set elsewhere. It suits owners of any powertrain and in any currency, people switching from Fuelio, Drivvo, Fuelly, aCar or Road Trip, and owners who want a clean service history to hand to the next buyer. Recurring costs (insurance, a lease, parking) are added automatically on their day, with an optional reminder before each payment; when the price changes, the new amount applies from a chosen day and earlier payments keep theirs.
 
 ## Free, for good
 
@@ -32,7 +32,6 @@ Whatever is free stays free. Free limits may go up later, never down.
 Your car and its records:
 - One active car. Sold cars do not count toward the limit.
 - Unlimited records of every kind: fuel and charging, services with parts and labor, expenses, mileage updates.
-- Recurring costs (insurance, a lease, parking) added automatically on their day, and Repeat on an expense, with an optional reminder before each payment. When the price changes, the new amount applies from a chosen day and earlier payments keep theirs.
 - Notes on everything.
 - Several fuels per car, for example gasoline and LPG in one car, with fuel use worked out for each fuel (gasoline, diesel, LPG, CNG, hydrogen, electric, plug-in hybrid), and any currency, including the Bulgarian lev to euro conversion.
 
