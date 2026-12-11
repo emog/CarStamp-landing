@@ -638,3 +638,57 @@ article.prose{container-type:inline-size}
 .fe-result .fe-empty{margin:10px 0 0;font-size:14px;color:var(--muted)}
 .fe-has .fe-empty{display:none}
 .fe-card:not(.fe-has) dd{color:var(--muted)}
+
+/* The printable maintenance checklist (checklist_tool.py): a sheet on screen, the only thing printed */
+.mc-sheet{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin:28px 0 10px}
+.mc-brand{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-weight:650;font-size:17px;letter-spacing:-.01em}
+.mc-brand img{width:26px;height:26px;border-radius:6px}
+.mc-head{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:0 0 14px}
+.mc-head strong{font-size:19px;flex-basis:100%}
+.mc-head span{flex:1 1 9em;display:flex;gap:6px;white-space:nowrap;color:var(--muted);font-size:14px}
+.mc-head i{flex:1;border-bottom:1px solid var(--line);min-width:4em}
+.mc-scroll{overflow-x:auto;margin:0 0 16px}
+.mc-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.35}
+.mc-cap{font-weight:700;font-size:15px;margin:0 0 6px}
+.mc-cap span{font-weight:400;color:var(--muted)}
+.mc-table th,.mc-table td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:middle}
+.mc-table thead th{font-size:12px;font-weight:600;color:var(--muted)}
+.mc-table tbody th{font-weight:500}
+.mc-monthly{min-width:560px}
+.mc-monthly th.mc-m{text-align:center;padding:4px 0;width:4.2%}
+.mc-box{text-align:center;padding:4px 0}
+.mc-box span{display:inline-block;width:12px;height:12px;border:1.5px solid var(--muted);border-radius:3px;vertical-align:middle}
+.mc-due{min-width:560px}
+.mc-due th:first-child{width:30%}.mc-due td.mc-blank{width:20%}
+.mc-renew{max-width:420px}.mc-renew td.mc-blank{width:55%}
+.mc-blank{height:1.9em}
+@media (max-width:520px){.mc-sheet{padding:16px 14px}}
+.mc-foot{margin:0;font-size:12px;color:var(--muted);text-align:right}
+.mc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 24px}
+.mc-actions span{font-size:14px;color:var(--muted);flex:1 1 16em}
+.mc-print{font:inherit;font-size:16px;font-weight:600;color:var(--btn-ink);background:var(--btn);border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
+.mc-print:hover{background:var(--btn-hover)}
+.mc-print:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media print{
+  html:has(.mc-sheet),html:has(.mc-sheet) body{background:#fff !important;color:#000 !important}
+  html:has(.mc-sheet) body *:not(:has(.mc-sheet)):not(.mc-sheet):not(.mc-sheet *){display:none !important}
+  html:has(.mc-sheet) body *:has(.mc-sheet){margin:0 !important;padding:0 !important;border:0 !important;background:none !important;box-shadow:none !important;max-width:none !important;width:auto !important;display:block !important}
+  .mc-sheet{border:0;box-shadow:none;padding:0;margin:0;background:#fff;color:#000}
+  .mc-sheet *{color:#000 !important}
+  .mc-scroll{overflow:visible;margin:0 0 9px}
+  .mc-head{margin:0 0 8px}
+  .mc-brand{margin:0 0 6px;font-size:13pt}
+  .mc-brand img{width:22px;height:22px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .mc-table{font-size:9.5pt;line-height:1.25}
+  .mc-cap{font-size:10.5pt;margin:0 0 3px}
+  .mc-table th,.mc-table td{padding:3px 6px}
+  .mc-table thead th{font-size:8.5pt}
+  .mc-box{padding:3px 0}
+  .mc-table th,.mc-table td{border-color:#888 !important}
+  .mc-monthly,.mc-due{min-width:0}
+  .mc-box span{border-color:#444}
+  .mc-blank{height:2.1em}
+  .mc-due tbody th,.mc-due td{padding-top:5px;padding-bottom:5px}
+  .mc-head i{border-color:#444}
+  @page{margin:10mm}
+}

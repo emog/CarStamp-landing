@@ -142,6 +142,10 @@ Nothing is deleted, on the device or in iCloud or Google Drive.
 - https://carstamp.app/bg/blog/sell-car-privately-records/ : the private sale guide (Bulgarian)
 - https://carstamp.app/blog/build-service-history/ : find or rebuild a car's service history: recovering maintenance records from dealers by VIN, inspection and title records, email and card statements, and starting a clean record
 - https://carstamp.app/bg/blog/build-service-history/ : the service history guide (Bulgarian)
+- https://carstamp.app/blog/car-maintenance-checklist/ : a printable car maintenance checklist: what to check monthly, at every oil change, yearly and every few years, typical intervals with sources (NHTSA, AAA)
+- https://carstamp.app/bg/blog/car-maintenance-checklist/ : the printable maintenance checklist (Bulgarian)
+- https://carstamp.app/blog/fuel-economy-calculator/ : gas mileage calculator: mpg or L/100 km from a fill-up, mpg (US and UK), L/100 km and km/L conversion with a table, trip fuel cost
+- https://carstamp.app/bg/blog/fuel-economy-calculator/ : the fuel economy calculator (Bulgarian)
 - https://carstamp.app/blog/oil-brake-fluid-coolant-intervals/ : how often to change oil, brake fluid and coolant: typical intervals in miles, km and years, severe service, oil life monitors, with a table
 - https://carstamp.app/bg/blog/oil-brake-fluid-coolant-intervals/ : the fluids guide (Bulgarian)
 - https://carstamp.app/blog/timing-belt-or-chain/ : timing belt or chain: how to tell which an engine has, belt intervals, interference engines, wet belts, chain stretch signs, checking a used car
@@ -156,7 +160,7 @@ Nothing is deleted, on the device or in iCloud or Google Drive.
 - https://carstamp.app/bg/blog/yearly-car-checklist/ : the renewals guide (Bulgarian)
 - https://carstamp.app/blog/ev-charging-cost/ : how much it costs to charge an EV: cost per kWh and per 100 miles or 100 km at home and in public, charging losses, solar, winter, plug-in hybrids, regulated Bulgarian prices
 - https://carstamp.app/bg/blog/ev-charging-cost/ : the EV charging cost guide (Bulgarian)
-- https://carstamp.app/blog/ev-vs-gas-car/ : eV vs gas car: an honest cost comparison: purchase, incentives, running cost per 100 miles, insurance, depreciation, battery wear, break-even examples, in the U.S., Canada, the UK and Bulgaria
+- https://carstamp.app/blog/ev-vs-gas-car/ : EV vs gas car: an honest cost comparison: purchase, incentives, running cost per 100 miles, insurance, depreciation, battery wear, break-even examples, in the U.S., Canada, the UK and Bulgaria, with a break-even calculator
 - https://carstamp.app/bg/blog/ev-vs-gas-car/ : the EV vs gas comparison (Bulgarian)
 - https://carstamp.app/blog/ev-vs-gas-car-maintenance/ : eV vs gas car maintenance: item by item: what an EV skips, what it still needs, tires, brakes, the 12 V and high-voltage batteries, warranty, and the cost studies
 - https://carstamp.app/bg/blog/ev-vs-gas-car-maintenance/ : the EV maintenance comparison (Bulgarian)

@@ -203,6 +203,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/blog/car-cost-per-mile/"/>
   </url>
   <url>
+    <loc>https://carstamp.app/blog/car-maintenance-checklist/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/blog/car-maintenance-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/blog/car-maintenance-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/blog/car-maintenance-checklist/"/>
+  </url>
+  <url>
+    <loc>https://carstamp.app/bg/blog/car-maintenance-checklist/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/blog/car-maintenance-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/blog/car-maintenance-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/blog/car-maintenance-checklist/"/>
+  </url>
+  <url>
     <loc>https://carstamp.app/blog/dashboard-warning-lights/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/blog/dashboard-warning-lights/"/>

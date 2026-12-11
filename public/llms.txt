@@ -72,21 +72,25 @@ Key facts:
 - [Частна продажба на автомобил](https://carstamp.app/bg/blog/sell-car-privately-records/): the private sale guide in Bulgarian
 - [Find or rebuild a car's service history](https://carstamp.app/blog/build-service-history/): recovering maintenance records from dealers by VIN, inspection and title records, email and card statements, and starting a clean record
 - [Сервизна история по VIN](https://carstamp.app/bg/blog/build-service-history/): the service history guide in Bulgarian
+- [Car maintenance checklist (printable)](https://carstamp.app/blog/car-maintenance-checklist/): a one-page sheet to print, with what to check monthly, at every oil change, yearly and every few years, typical intervals with sources (NHTSA, AAA)
+- [Списък за поддръжката на автомобила](https://carstamp.app/bg/blog/car-maintenance-checklist/): the printable maintenance checklist in Bulgarian
 - [How often to change oil, brake fluid and coolant](https://carstamp.app/blog/oil-brake-fluid-coolant-intervals/): typical intervals in miles, km and years, severe service, oil life monitors, with a table
 - [Масло, спирачна течност и антифриз](https://carstamp.app/bg/blog/oil-brake-fluid-coolant-intervals/): the fluids guide in Bulgarian
 - [Timing belt or chain](https://carstamp.app/blog/timing-belt-or-chain/): how to tell which an engine has, belt intervals, interference engines, wet belts, chain stretch signs, checking a used car
 - [Ангренажен ремък или верига](https://carstamp.app/bg/blog/timing-belt-or-chain/): the timing belt guide in Bulgarian
 - [Car cost per mile](https://carstamp.app/blog/car-cost-per-mile/): the formula with depreciation, loan interest, fixed and running costs, worked examples in miles and km, IRS, CRA, ATO and AAA benchmarks
 - [Колко струва един километър](https://carstamp.app/bg/blog/car-cost-per-mile/): the cost per km guide in Bulgarian
+- [Gas mileage calculator](https://carstamp.app/blog/fuel-economy-calculator/): free calculators for mpg or L/100 km from a fill-up, conversion between mpg (US and UK), L/100 km and km/L with a table, and a trip's fuel cost
+- [Калкулатор за разход на гориво](https://carstamp.app/bg/blog/fuel-economy-calculator/): the fuel economy calculator in Bulgarian
 - [How to calculate fuel economy](https://carstamp.app/blog/calculate-fuel-economy/): the full-tank method, mpg, L/100 km and km/L formulas and conversions, why the dashboard differs, winter effects
 - [Реален разход на гориво](https://carstamp.app/bg/blog/calculate-fuel-economy/): the fuel economy guide in Bulgarian
 - [Winter tires: swap, storage and tread](https://carstamp.app/blog/winter-tires-swap-storage/): when to swap, where winter tires are required by law, the snowflake mark, storage, tread depth and tire age
 - [Зимни гуми](https://carstamp.app/bg/blog/winter-tires-swap-storage/): the winter tire guide in Bulgarian
 - [Car renewal checklist](https://carstamp.app/blog/yearly-car-checklist/): insurance, registration, inspection and road tax dates in the U.S., Canada, Australia, the UK and Bulgaria, what a lapse costs, how to budget
 - [Сроковете на автомобила: ГТП, гражданска, винетка, данък](https://carstamp.app/bg/blog/yearly-car-checklist/): the renewals guide in Bulgarian
-- [How much it costs to charge an EV](https://carstamp.app/blog/ev-charging-cost/): cost per kWh and per 100 miles or 100 km at home and in public, charging losses, solar, winter, plug-in hybrids, regulated Bulgarian prices
+- [How much it costs to charge an EV](https://carstamp.app/blog/ev-charging-cost/): cost per kWh and per 100 miles or 100 km at home and in public, charging losses, solar, winter, plug-in hybrids, regulated Bulgarian prices, with a charging cost calculator
 - [Колко струват 100 км с електромобил](https://carstamp.app/bg/blog/ev-charging-cost/): the EV charging cost guide in Bulgarian
-- [EV vs gas car](https://carstamp.app/blog/ev-vs-gas-car/): an honest cost comparison: purchase, incentives, running cost per 100 miles, insurance, depreciation, battery wear, break-even examples, in the U.S., Canada, the UK and Bulgaria
+- [EV vs gas car](https://carstamp.app/blog/ev-vs-gas-car/): an honest cost comparison: purchase, incentives, running cost per 100 miles, insurance, depreciation, battery wear, break-even examples, in the U.S., Canada, the UK and Bulgaria, with a break-even calculator
 - [Електромобил или бензин](https://carstamp.app/bg/blog/ev-vs-gas-car/): the EV vs gas comparison in Bulgarian
 - [EV vs gas car maintenance](https://carstamp.app/blog/ev-vs-gas-car-maintenance/): item by item: what an EV skips, what it still needs, tires, brakes, the 12 V and high-voltage batteries, warranty, and the cost studies
 - [Поддръжка на електромобил](https://carstamp.app/bg/blog/ev-vs-gas-car-maintenance/): the EV maintenance comparison in Bulgarian
