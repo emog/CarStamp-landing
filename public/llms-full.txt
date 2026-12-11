@@ -118,6 +118,8 @@ Nothing is deleted, on the device or in iCloud or Google Drive.
 - https://carstamp.app/support/ : support (English)
 - https://carstamp.app/bg/ : home (Bulgarian)
 - https://carstamp.app/bg/privacy/ : privacy policy (Bulgarian)
+- https://carstamp.app/ipad/ : CarStamp for iPad (English); https://carstamp.app/bg/ipad/ (Bulgarian)
+- https://carstamp.app/mac/ : CarStamp for Mac, built for the Mac (English); https://carstamp.app/bg/mac/ (Bulgarian)
 - https://carstamp.app/android/ : CarStamp for Android (English); https://carstamp.app/bg/android/ (Bulgarian)
 - https://carstamp.app/privacy/android/ : privacy policy of CarStamp for Android (English); https://carstamp.app/bg/privacy/android/ (Bulgarian)
 - https://carstamp.app/bg/support/ : support (Bulgarian)

@@ -717,3 +717,11 @@ article.prose{container-type:inline-size}
   .mc-cap span{font-size:9pt}
   @page{margin:10mm}
 }
+
+/* The iPad and Mac pages: four real screenshots, two by two (one column on a phone) */
+.plat-shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0 6px}
+.plat-shots figure{margin:0}
+.plat-shots img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.plat-shots figcaption{margin-top:8px;font-size:14px;color:var(--muted);text-align:center}
+.plat-note{font-size:14px;color:var(--muted);margin:0 0 8px}
+@media (max-width:640px){.plat-shots{grid-template-columns:1fr}}

@@ -47,6 +47,8 @@ Key facts:
 - [Support](https://carstamp.app/support/): help, contact and common questions
 - [CarStamp на български](https://carstamp.app/bg/): the home page in Bulgarian
 - [Поверителност](https://carstamp.app/bg/privacy/): the privacy policy in Bulgarian
+- [CarStamp for iPad](https://carstamp.app/ipad/): the iPad app, with a sidebar in landscape; Bulgarian at https://carstamp.app/bg/ipad/
+- [CarStamp for Mac](https://carstamp.app/mac/): the Mac app, built for the Mac, with sortable tables and CSV import; Bulgarian at https://carstamp.app/bg/mac/
 - [CarStamp for Android](https://carstamp.app/android/): CarStamp on Android phones and tablets, on Google Play
 - [CarStamp for Android Privacy Policy](https://carstamp.app/privacy/android/): the Android app's privacy policy
 - [CarStamp за Android](https://carstamp.app/bg/android/): the Android page in Bulgarian

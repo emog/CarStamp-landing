@@ -133,6 +133,34 @@
     <image:image><image:loc>https://carstamp.app/press/files/carstamp-vision-overview-bg.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://carstamp.app/ipad/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/ipad/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/ipad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/ipad/"/>
+  </url>
+  <url>
+    <loc>https://carstamp.app/bg/ipad/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/ipad/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/ipad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/ipad/"/>
+  </url>
+  <url>
+    <loc>https://carstamp.app/mac/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/mac/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/mac/"/>
+  </url>
+  <url>
+    <loc>https://carstamp.app/bg/mac/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/mac/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carstamp.app/mac/"/>
+  </url>
+  <url>
     <loc>https://carstamp.app/blog/acar-for-iphone/</loc>
     <lastmod>2026-10-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://carstamp.app/blog/acar-for-iphone/"/>
