@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=seal">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=seal">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=seal">
-<link rel="stylesheet" href="/assets/site.css?v=bdaedbe57f">
+<link rel="stylesheet" href="/assets/site.css?v=5f85fd1fa9">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-12-08">
 <meta property="og:site_name" content="CarStamp">
@@ -45,7 +45,7 @@
       "url": "https://carstamp.app/bg/blog/ev-vs-gas-car/",
       "mainEntityOfPage": "https://carstamp.app/bg/blog/ev-vs-gas-car/",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-11",
       "image": "https://carstamp.app/assets/og/blog-ev-vs-gas-car-bg.jpg",
       "author": {
         "@type": "Person",
@@ -77,6 +77,32 @@
       "about": {
         "@type": "Thing",
         "name": "Електромобил или бензин: разходи"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://carstamp.app/bg/blog/ev-vs-gas-car/#tool",
+      "name": "Електромобил или бензин: кое излиза по-изгодно?",
+      "url": "https://carstamp.app/bg/blog/ev-vs-gas-car/",
+      "inLanguage": "bg",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (in the browser)",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/ev-vs-gas-car/#article"
       }
     },
     {
@@ -192,7 +218,7 @@
     
     <h1>Електромобил или бензин: кое излиза <span class="nowrap">по-изгодно</span>?</h1>
     <p class="lede">Електромобилът е евтин за каране, но скъп за купуване, а при бензиновия автомобил е обратното. Кой ще ви излезе <span class="nowrap">по-евтино</span>, зависи от три неща: къде можете да зареждате, колко карате и колко години ще държите автомобила. <span class="nowrap">По-долу</span> са цифрите, за да си направите сметката сами.</p>
-        <p class="doc-date"><time datetime="2026-12-08">8 декември 2026 г.</time> · Обновено на <time datetime="2026-12-10">10 декември 2026 г.</time> · Емил Георгиев, разработчикът на CarStamp</p>
+        <p class="doc-date"><time datetime="2026-12-08">8 декември 2026 г.</time> · Обновено на <time datetime="2026-12-11">11 декември 2026 г.</time> · Емил Георгиев, разработчикът на CarStamp</p>
     
   </div>
 </div>
@@ -201,6 +227,7 @@
     <h2 id="toc-title">На тази страница</h2>
     <ol>
       <li><a href="#short-answer">Накратко</a></li>
+      <li><a href="#calculator">Калкулатор: кога се изплаща електромобилът</a></li>
       <li><a href="#purchase">С колко е <span class="nowrap">по-скъп</span> електромобилът при покупка?</a></li>
       <li><a href="#running-cost">Колко струват 100 км с ток, бензин, дизел и газ?</a></li>
       <li><a href="#maintenance"><span class="nowrap">По-евтина</span> ли е поддръжката на електромобил?</a></li>
@@ -220,6 +247,130 @@
 <h2 id="short-answer">Накратко</h2>
 <p><strong>Ако го зареждате у дома на нощна тарифа, електромобилът минава 100 км за около 2,12 €, а бензинов автомобил с реален разход 8 л/100 км харчи за тях около 11,52 €.</strong> Ако нямате гараж и зареждате само на платени станции (0,32 до 0,50 € за кВтч без абонамент според мрежата), 100 км струват 7,40 до 11,50 €, обикновено около 9 €, тоест с около една пета <span class="nowrap">по-малко</span> от бензина. С газова уредба (<span class="nowrap">пропан-бутан</span>) 100 км с бензинов автомобил излизат около 7,80 €, а самият автомобил струва много <span class="nowrap">по-малко</span>. Електромобилът се изплаща, ако <strong>зареждате у дома, карате много и го държите години наред</strong>.</p>
 <p>Цените на тока са регулираните цени за битови клиенти с ДДС, в сила от 1 юли 2026 г., а горивата са средните цени по fuelo.net към 7 декември 2026 г. Където цената е примерна, това е отбелязано.</p>
+<h2 id="calculator">Калкулатор: кога се изплаща електромобилът</h2>
+<div class="fe-tool" data-lang="bg" data-kind="ev">
+<form class="fe-card" id="ev-break" data-tool="break_even" novalidate>
+<h3>Електромобил или бензин: разходи и изплащане</h3><p class="fe-hint">Сложете своите числа: примерът е този, който е сметнат в статията.</p>
+<div class="fe-field"><label for="be-d">Разстояние за година</label><div class="fe-row"><input id="be-d" name="be-d" type="text" inputmode="decimal" autocomplete="off" value="15000"><select name="du" aria-label="Разстояние за година: мерна единица"><option value="km" selected>км</option><option value="mi">мили</option></select></div></div>
+<div class="fe-field"><label for="be-g">Разход на бензиновия автомобил</label><div class="fe-row"><input id="be-g" name="be-g" type="text" inputmode="decimal" autocomplete="off" value="8"><select name="gu" aria-label="Разход на бензиновия автомобил: мерна единица"><option value="l100" selected>л/100 км</option><option value="kml">км/л</option><option value="mpg_us">mpg (САЩ)</option><option value="mpg_uk">mpg (Великобритания)</option></select></div></div>
+<div class="fe-field"><label for="be-f">Цена на горивото</label><div class="fe-row"><input id="be-f" name="be-f" type="text" inputmode="decimal" autocomplete="off" value="1,44"><select name="fu" aria-label="Цена на горивото: мерна единица"><option value="l" selected>за литър</option><option value="usgal">за американски галон</option><option value="ukgal">за британски галон</option></select></div><p class="fe-small">във всяка валута</p></div>
+<div class="fe-field"><label for="be-e">Разход на електромобила (по електромера)</label><div class="fe-row"><input id="be-e" name="be-e" type="text" inputmode="decimal" autocomplete="off" value="23"><select name="eu" aria-label="Разход на електромобила (по електромера): мерна единица"><option value="kwh100km" selected>кВтч/100 км</option><option value="kmkwh">км/кВтч</option><option value="kwh100mi">кВтч/100 мили</option><option value="mikwh">мили/кВтч</option></select></div></div>
+<div class="fe-field"><label for="be-h">Цена на кВтч у дома</label><div class="fe-row fe-row-single"><input id="be-h" name="be-h" type="text" inputmode="decimal" autocomplete="off" value="0,0919"></div></div>
+<div class="fe-field"><label for="be-p">Цена на кВтч на станция</label><div class="fe-row fe-row-single"><input id="be-p" name="be-p" type="text" inputmode="decimal" autocomplete="off" value="0,40"></div></div>
+<div class="fe-field"><label for="be-s">Дял на зарежданията у дома (%)</label><div class="fe-row fe-row-single"><input id="be-s" name="be-s" type="text" inputmode="decimal" autocomplete="off" value="90"></div></div>
+<div class="fe-field"><label for="be-o">Други спестявания за година (по избор)</label><div class="fe-row fe-row-single"><input id="be-o" name="be-o" type="text" inputmode="decimal" autocomplete="off" value="187"></div><p class="fe-small">поддръжка, данъци или такси, които електромобилът спестява</p></div>
+<div class="fe-field"><label for="be-x">С колко е <span class="nowrap">по-скъп</span> електромобилът</label><div class="fe-row fe-row-single"><input id="be-x" name="be-x" type="text" inputmode="decimal" autocomplete="off" value="8000"></div></div>
+<div class="fe-result" aria-live="polite"><p class="fe-res-title">Резултат</p><dl><div><dt>Бензин за година</dt><dd><output name="gas_year" for="ev-break">–</output></dd></div><div><dt>Ток за година</dt><dd><output name="ev_year" for="ev-break">–</output></dd></div><div><dt>Спестено за година</dt><dd><output name="saving" for="ev-break">–</output></dd></div><div><dt>Години до изплащане</dt><dd><output name="years" for="ev-break">–</output></dd></div></dl><p class="fe-empty">Въведете числата <span class="nowrap">по-горе</span>, за да видите резултата.</p></div>
+</form>
+</div>
+<script>
+(function () {
+  var MILE_KM = 1.609344, USGAL_L = 3.785411784, UKGAL_L = 4.54609, LOSS = 0.9;
+  var PER_L = { usgal: USGAL_L, ukgal: UKGAL_L, l: 1 };
+  function toL100(value, unit) {
+    if (!(value > 0)) return null;
+    if (unit === 'l100') return value;
+    if (unit === 'kml') return 100 / value;
+    if (unit === 'mpg_us') return 100 * USGAL_L / (value * MILE_KM);
+    if (unit === 'mpg_uk') return 100 * UKGAL_L / (value * MILE_KM);
+    return null;
+  }
+  function kwhPerKm(value, unit, source) {
+    if (!(value > 0)) return null;
+    var e = unit === 'kwh100mi' ? value / 100 / MILE_KM : unit === 'kwh100km' ? value / 100 :
+            unit === 'mikwh' ? 1 / (value * MILE_KM) : unit === 'kmkwh' ? 1 / value : null;
+    if (e === null) return null;
+    return source === 'car' ? e / LOSS : e;
+  }
+  function charging(value, unit, source, home, pub, share, distance, distUnit) {
+    var e = kwhPerKm(value, unit, source);
+    if (e === null) return null;
+    var out = { kwh100mi: e * 100 * MILE_KM, kwh100km: e * 100 };
+    share = (share >= 0) ? Math.min(Math.max(share, 0), 100) / 100 : 1;
+    var hasH = home > 0, hasP = pub > 0;
+    if (!hasH && !hasP) return out;
+    if (hasH) { out.home_100mi = e * 100 * MILE_KM * home; out.home_100km = e * 100 * home; }
+    if (hasP) { out.public_100mi = e * 100 * MILE_KM * pub; out.public_100km = e * 100 * pub; }
+    var mix = (hasH && hasP) ? share * home + (1 - share) * pub : (hasH ? home : pub);
+    out.mix_100mi = e * 100 * MILE_KM * mix;
+    out.mix_100km = e * 100 * mix;
+    if (distance > 0) {
+      var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+      out.kwh_year = e * km;
+      out.mix_year = e * km * mix;
+    }
+    return out;
+  }
+  function breakEven(distance, distUnit, gasValue, gasUnit, fuelPrice, fuelUnit, evValue, evUnit, home, pub, share, other, extra) {
+    var l100 = toL100(gasValue, gasUnit), e = kwhPerKm(evValue, evUnit, 'wall');
+    if (l100 === null || e === null || !(distance > 0) || !(fuelPrice > 0)) return null;
+    var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+    var gasYear = km * l100 / 100 / PER_L[fuelUnit] * fuelPrice;
+    share = Math.min(Math.max(share >= 0 ? share : 0, 0), 100) / 100;
+    var price;
+    if (home > 0 && pub > 0) price = share * home + (1 - share) * pub;
+    else if (home > 0 || pub > 0) price = home > 0 ? home : pub;
+    else return null;
+    var kwh = e * km, evYear = kwh * price;
+    var saving = gasYear - evYear + (other > 0 ? other : 0);
+    var years = (extra > 0 && saving > 0) ? extra / saving : null;
+    return { gas_year: gasYear, ev_year: evYear, kwh_year: kwh, saving: saving, years: years };
+  }
+  function num(s) {
+    s = String(s || '').trim().replace(/\s/g, '').replace(',', '.');
+    if (!/^\d*\.?\d+$|^\d+\.$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  var EV = { kwhPerKm: kwhPerKm, charging: charging, breakEven: breakEven, num: num };
+  if (typeof window !== 'undefined') window.EV = EV;
+  if (typeof module !== 'undefined') module.exports = EV;
+  if (typeof document === 'undefined') return;
+
+  var root = document.querySelector('.fe-tool[data-kind="ev"]');
+  if (!root) return;
+  var lang = root.getAttribute('data-lang') === 'bg' ? 'bg' : 'en';
+  var T = lang === 'bg' ? { never: 'Не се изплаща от разходите за път', years: 'години' } : { never: 'Never, on running costs', years: 'years' };
+  function f(x, d) {
+    return new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' }).format(x);
+  }
+  function show(form, values) {
+    var any = false;
+    form.querySelectorAll('output').forEach(function (o) {
+      var v = values ? values[o.name] : null;
+      o.textContent = (v === null || v === undefined) ? '–' : v;
+      if (v !== null && v !== undefined) any = true;
+    });
+    form.classList.toggle('fe-has', any);
+  }
+  function v(el, name) { return num(el[name].value); }
+  function update(form) {
+    var el = form.elements;
+    if (form.getAttribute('data-tool') === 'charging') {
+      var s = el['ev-s'].value.trim() === '' ? -1 : v(el, 'ev-s');
+      var r = charging(v(el, 'ev-e'), el.eu.value, el.src.value, v(el, 'ev-h'), v(el, 'ev-p'), s, v(el, 'ev-d'), el.du.value);
+      if (!r || r.mix_100km === undefined) return show(form, null);
+      var o = {};
+      ['home_100mi', 'home_100km', 'public_100mi', 'public_100km', 'mix_100mi', 'mix_100km'].forEach(function (k) {
+        if (r[k] !== undefined) o[k] = f(r[k], 2);
+      });
+      if (r.kwh_year !== undefined) { o.kwh_year = f(Math.round(r.kwh_year), 0); o.mix_year = f(Math.round(r.mix_year), 0); }
+      return show(form, o);
+    }
+    var b = breakEven(v(el, 'be-d'), el.du.value, v(el, 'be-g'), el.gu.value, v(el, 'be-f'), el.fu.value,
+                      v(el, 'be-e'), el.eu.value, v(el, 'be-h'), v(el, 'be-p'), v(el, 'be-s'), v(el, 'be-o'), v(el, 'be-x'));
+    if (!b) return show(form, null);
+    var x = v(el, 'be-x');
+    show(form, { gas_year: f(Math.round(b.gas_year), 0), ev_year: f(Math.round(b.ev_year), 0), saving: f(Math.round(b.saving), 0),
+                 years: b.years !== null ? f(b.years, 1) + ' ' + T.years : (x > 0 ? T.never : null) });
+  }
+  root.querySelectorAll('form').forEach(function (form) {
+    form.addEventListener('input', function () { update(form); });
+    form.addEventListener('change', function () { update(form); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); update(form); });
+    update(form);
+  });
+})();
+</script>
 <h2 id="purchase">С колко е <span class="nowrap">по-скъп</span> електромобилът при покупка?</h2>
 <p>Нов електромобил все още струва повече от сравним бензинов автомобил или хибрид, макар че с <span class="nowrap">по-евтините</span> малки модели разликата намалява. Към декември 2026 г. в България няма действаща държавна субсидия за граждани, които купуват електромобил. Имаше обявени намерения и програми, но за физически лица досега не е отворена нито една. Ако чуете за такава, проверете на сайта на Министерството на околната среда и водите, а не в обявата на търговеца.</p>
 <p>За фирмите има облекчение: електромобилите, придобити от 1 януари 2026 г., могат да се амортизират данъчно с до 50% годишно. Частните лица имат облекчения при годишните разходи, за тях вижте <span class="nowrap">по-долу</span>.</p>

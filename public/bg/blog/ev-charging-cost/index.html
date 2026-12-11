@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=seal">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=seal">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=seal">
-<link rel="stylesheet" href="/assets/site.css?v=bdaedbe57f">
+<link rel="stylesheet" href="/assets/site.css?v=5f85fd1fa9">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-12-08">
 <meta property="og:site_name" content="CarStamp">
@@ -45,7 +45,7 @@
       "url": "https://carstamp.app/bg/blog/ev-charging-cost/",
       "mainEntityOfPage": "https://carstamp.app/bg/blog/ev-charging-cost/",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-11",
       "image": "https://carstamp.app/assets/og/blog-ev-charging-cost-bg.jpg",
       "author": {
         "@type": "Person",
@@ -77,6 +77,32 @@
       "about": {
         "@type": "Thing",
         "name": "Колко струва зареждането на електромобил"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://carstamp.app/bg/blog/ev-charging-cost/#tool",
+      "name": "Колко струва зареждането на електромобил: у дома и на зарядна станция",
+      "url": "https://carstamp.app/bg/blog/ev-charging-cost/",
+      "inLanguage": "bg",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (in the browser)",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/ev-charging-cost/#article"
       }
     },
     {
@@ -192,7 +218,7 @@
     
     <h1>Колко струва зареждането на електромобил: у дома и на зарядна станция</h1>
     <p class="lede">У дома зареждането е евтино, а бързото зареждане по пътя не е. И нито една от двете цени не се вижда на екрана на автомобила. Колко ви струват реално 100 км на ток? Сметката е проста, стига да знаете кои кВтч да броите.</p>
-        <p class="doc-date"><time datetime="2026-12-08">8 декември 2026 г.</time> · Обновено на <time datetime="2026-12-10">10 декември 2026 г.</time> · Емил Георгиев, разработчикът на CarStamp</p>
+        <p class="doc-date"><time datetime="2026-12-08">8 декември 2026 г.</time> · Обновено на <time datetime="2026-12-11">11 декември 2026 г.</time> · Емил Георгиев, разработчикът на CarStamp</p>
     
   </div>
 </div>
@@ -201,6 +227,7 @@
     <h2 id="toc-title">На тази страница</h2>
     <ol>
       <li><a href="#short-answer">Накратко</a></li>
+      <li><a href="#calculator">Калкулатор: колко струва зареждането</a></li>
       <li><a href="#wall-vs-battery">Защо плащате повече кВтч, отколкото влизат в батерията</a></li>
       <li><a href="#home">Колко струва зареждането у дома?</a></li>
       <li><a href="#public">Как се плаща на зарядна станция: на кВтч, на минута и такса за сесия</a></li>
@@ -216,6 +243,127 @@
 <h2 id="short-answer">Накратко</h2>
 <p>За да намерите цената на 100 км с електромобил, <strong>умножете енергията, която плащате за 100 км, по цената на кВтч там, където сте заредили</strong>. Броете кВтч <strong>по електромера, зарядното у дома или касовата бележка на станцията</strong>, а не по екрана на автомобила. Около 10% се губят при зареждането, а при бавно зареждане от обикновен контакт и в студа - и повече. При 23 кВтч на 100 км и регулираната нощна тарифа от около 0,092 € за кВтч с ДДС 100 км у дома излизат около 2,12 €, а по дневната тарифа от около 0,154 € излизат около 3,54 €. На бърза станция без абонамент същите 100 км струват 7,40 до 11,50 € според мрежата (0,32 до 0,50 € за кВтч), обикновено около 9 €. Ако записвате всяко зареждане с кВтч и сумата, реалната цена се смята сама.</p>
 <p>Цените на тока у дома в статията са регулираните цени за домакинства от 1 юли 2026 г., с ДДС. Цената на бензина е по fuelo.net от декември 2026 г. Цените на станциите без абонамент, проверени на 10 декември 2026 г., се различават според мрежата: <a href="https://www.omv.bg/bg/mobilnost-i-zarezhdane/elektricheski-zariadni-stantcii/omv-emotion-tarifi">OMV eMotion</a> 0,32 € за кВтч с приложението и 0,37 до 0,41 € с карта на терминала, Kaufland 0,35 €, Electrocharge 0,39 €, <a href="https://finescharging.com/">Fines Charging</a>, <span class="nowrap">най-голямата</span> мрежа с бързи станции, обикновено 0,39 до 0,46 € според станцията, и <a href="https://www.eldrive.eu/bg-bg/pricing">Eldrive</a> 0,45 € на AC и 0,50 € на DC, а с абонамент PRO (9,71 € на месец) 0,30 €. Сравнение на всички мрежи поддържа <a href="https://www.goelectric.bg/zarezhdane/ceni">GoElectric</a>. В сметките <span class="nowrap">по-долу</span> типичната цена на станция е 0,40 €. Вашите цени ще намерите във фактурата за ток, а за станциите в приложението или на екрана на самата станция.</p>
+<h2 id="calculator">Калкулатор: колко струва зареждането</h2>
+<div class="fe-tool" data-lang="bg" data-kind="ev">
+<form class="fe-card" id="ev-charge" data-tool="charging" novalidate>
+<h3>Цена на зареждането</h3><p class="fe-hint">Енергията по електромера, стенното зарядно или бележката от станцията. Разходът от екрана на автомобила не включва загубите при зареждане.</p>
+<div class="fe-field"><label for="ev-e">Разход на енергия</label><div class="fe-row"><input id="ev-e" name="ev-e" type="text" inputmode="decimal" autocomplete="off" value="23"><select name="eu" aria-label="Разход на енергия: мерна единица"><option value="kwh100km" selected>кВтч/100 км</option><option value="kmkwh">км/кВтч</option><option value="kwh100mi">кВтч/100 мили</option><option value="mikwh">мили/кВтч</option></select></div></div>
+<div class="fe-field"><label for="ev-src">Откъде е числото</label><div class="fe-row fe-row-single"><select name="src" id="ev-src"><option value="wall" selected>Електромер, зарядно или бележка</option><option value="car">Екранът на автомобила (+10% загуби)</option></select></div></div>
+<div class="fe-field"><label for="ev-h">Цена на кВтч у дома</label><div class="fe-row fe-row-single"><input id="ev-h" name="ev-h" type="text" inputmode="decimal" autocomplete="off" value="0,092"></div><p class="fe-small">във всяка валута</p></div>
+<div class="fe-field"><label for="ev-p">Цена на кВтч на станция</label><div class="fe-row fe-row-single"><input id="ev-p" name="ev-p" type="text" inputmode="decimal" autocomplete="off" value="0,40"></div></div>
+<div class="fe-field"><label for="ev-s">Дял на зарежданията у дома (%)</label><div class="fe-row fe-row-single"><input id="ev-s" name="ev-s" type="text" inputmode="decimal" autocomplete="off" value="90"></div></div>
+<div class="fe-field"><label for="ev-d">Километри за година (по избор)</label><div class="fe-row"><input id="ev-d" name="ev-d" type="text" inputmode="decimal" autocomplete="off" value="15000"><select name="du" aria-label="Километри за година (по избор): мерна единица"><option value="km" selected>км</option><option value="mi">мили</option></select></div></div>
+<div class="fe-result" aria-live="polite"><p class="fe-res-title">Резултат</p><dl class="fe-cols-3"><div><dt>У дома, на 100 км</dt><dd><output name="home_100km" for="ev-charge">–</output></dd></div><div><dt>На станция, на 100 км</dt><dd><output name="public_100km" for="ev-charge">–</output></dd></div><div><dt>Общо, на 100 км</dt><dd><output name="mix_100km" for="ev-charge">–</output></dd></div><div><dt>У дома, на 100 мили</dt><dd><output name="home_100mi" for="ev-charge">–</output></dd></div><div><dt>На станция, на 100 мили</dt><dd><output name="public_100mi" for="ev-charge">–</output></dd></div><div><dt>Общо, на 100 мили</dt><dd><output name="mix_100mi" for="ev-charge">–</output></dd></div><div><dt>кВтч за година</dt><dd><output name="kwh_year" for="ev-charge">–</output></dd></div><div><dt>Ток за година</dt><dd><output name="mix_year" for="ev-charge">–</output></dd></div></dl><p class="fe-empty">Въведете числата <span class="nowrap">по-горе</span>, за да видите резултата.</p></div>
+</form>
+</div>
+<script>
+(function () {
+  var MILE_KM = 1.609344, USGAL_L = 3.785411784, UKGAL_L = 4.54609, LOSS = 0.9;
+  var PER_L = { usgal: USGAL_L, ukgal: UKGAL_L, l: 1 };
+  function toL100(value, unit) {
+    if (!(value > 0)) return null;
+    if (unit === 'l100') return value;
+    if (unit === 'kml') return 100 / value;
+    if (unit === 'mpg_us') return 100 * USGAL_L / (value * MILE_KM);
+    if (unit === 'mpg_uk') return 100 * UKGAL_L / (value * MILE_KM);
+    return null;
+  }
+  function kwhPerKm(value, unit, source) {
+    if (!(value > 0)) return null;
+    var e = unit === 'kwh100mi' ? value / 100 / MILE_KM : unit === 'kwh100km' ? value / 100 :
+            unit === 'mikwh' ? 1 / (value * MILE_KM) : unit === 'kmkwh' ? 1 / value : null;
+    if (e === null) return null;
+    return source === 'car' ? e / LOSS : e;
+  }
+  function charging(value, unit, source, home, pub, share, distance, distUnit) {
+    var e = kwhPerKm(value, unit, source);
+    if (e === null) return null;
+    var out = { kwh100mi: e * 100 * MILE_KM, kwh100km: e * 100 };
+    share = (share >= 0) ? Math.min(Math.max(share, 0), 100) / 100 : 1;
+    var hasH = home > 0, hasP = pub > 0;
+    if (!hasH && !hasP) return out;
+    if (hasH) { out.home_100mi = e * 100 * MILE_KM * home; out.home_100km = e * 100 * home; }
+    if (hasP) { out.public_100mi = e * 100 * MILE_KM * pub; out.public_100km = e * 100 * pub; }
+    var mix = (hasH && hasP) ? share * home + (1 - share) * pub : (hasH ? home : pub);
+    out.mix_100mi = e * 100 * MILE_KM * mix;
+    out.mix_100km = e * 100 * mix;
+    if (distance > 0) {
+      var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+      out.kwh_year = e * km;
+      out.mix_year = e * km * mix;
+    }
+    return out;
+  }
+  function breakEven(distance, distUnit, gasValue, gasUnit, fuelPrice, fuelUnit, evValue, evUnit, home, pub, share, other, extra) {
+    var l100 = toL100(gasValue, gasUnit), e = kwhPerKm(evValue, evUnit, 'wall');
+    if (l100 === null || e === null || !(distance > 0) || !(fuelPrice > 0)) return null;
+    var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+    var gasYear = km * l100 / 100 / PER_L[fuelUnit] * fuelPrice;
+    share = Math.min(Math.max(share >= 0 ? share : 0, 0), 100) / 100;
+    var price;
+    if (home > 0 && pub > 0) price = share * home + (1 - share) * pub;
+    else if (home > 0 || pub > 0) price = home > 0 ? home : pub;
+    else return null;
+    var kwh = e * km, evYear = kwh * price;
+    var saving = gasYear - evYear + (other > 0 ? other : 0);
+    var years = (extra > 0 && saving > 0) ? extra / saving : null;
+    return { gas_year: gasYear, ev_year: evYear, kwh_year: kwh, saving: saving, years: years };
+  }
+  function num(s) {
+    s = String(s || '').trim().replace(/\s/g, '').replace(',', '.');
+    if (!/^\d*\.?\d+$|^\d+\.$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  var EV = { kwhPerKm: kwhPerKm, charging: charging, breakEven: breakEven, num: num };
+  if (typeof window !== 'undefined') window.EV = EV;
+  if (typeof module !== 'undefined') module.exports = EV;
+  if (typeof document === 'undefined') return;
+
+  var root = document.querySelector('.fe-tool[data-kind="ev"]');
+  if (!root) return;
+  var lang = root.getAttribute('data-lang') === 'bg' ? 'bg' : 'en';
+  var T = lang === 'bg' ? { never: 'Не се изплаща от разходите за път', years: 'години' } : { never: 'Never, on running costs', years: 'years' };
+  function f(x, d) {
+    return new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' }).format(x);
+  }
+  function show(form, values) {
+    var any = false;
+    form.querySelectorAll('output').forEach(function (o) {
+      var v = values ? values[o.name] : null;
+      o.textContent = (v === null || v === undefined) ? '–' : v;
+      if (v !== null && v !== undefined) any = true;
+    });
+    form.classList.toggle('fe-has', any);
+  }
+  function v(el, name) { return num(el[name].value); }
+  function update(form) {
+    var el = form.elements;
+    if (form.getAttribute('data-tool') === 'charging') {
+      var s = el['ev-s'].value.trim() === '' ? -1 : v(el, 'ev-s');
+      var r = charging(v(el, 'ev-e'), el.eu.value, el.src.value, v(el, 'ev-h'), v(el, 'ev-p'), s, v(el, 'ev-d'), el.du.value);
+      if (!r || r.mix_100km === undefined) return show(form, null);
+      var o = {};
+      ['home_100mi', 'home_100km', 'public_100mi', 'public_100km', 'mix_100mi', 'mix_100km'].forEach(function (k) {
+        if (r[k] !== undefined) o[k] = f(r[k], 2);
+      });
+      if (r.kwh_year !== undefined) { o.kwh_year = f(Math.round(r.kwh_year), 0); o.mix_year = f(Math.round(r.mix_year), 0); }
+      return show(form, o);
+    }
+    var b = breakEven(v(el, 'be-d'), el.du.value, v(el, 'be-g'), el.gu.value, v(el, 'be-f'), el.fu.value,
+                      v(el, 'be-e'), el.eu.value, v(el, 'be-h'), v(el, 'be-p'), v(el, 'be-s'), v(el, 'be-o'), v(el, 'be-x'));
+    if (!b) return show(form, null);
+    var x = v(el, 'be-x');
+    show(form, { gas_year: f(Math.round(b.gas_year), 0), ev_year: f(Math.round(b.ev_year), 0), saving: f(Math.round(b.saving), 0),
+                 years: b.years !== null ? f(b.years, 1) + ' ' + T.years : (x > 0 ? T.never : null) });
+  }
+  root.querySelectorAll('form').forEach(function (form) {
+    form.addEventListener('input', function () { update(form); });
+    form.addEventListener('change', function () { update(form); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); update(form); });
+    update(form);
+  });
+})();
+</script>
 <h2 id="wall-vs-battery">Защо плащате повече кВтч, отколкото влизат в батерията</h2>
 <p>По пътя от контакта до батерията част от енергията се превръща в топлина. Губи се в кабела, в бордовото зарядно (то превръща променливия ток от мрежата в постоянен за батерията) и в самата батерия. Докато автомобилът се зарежда, в него работят вентилатори, помпи, а понякога и нагревател на батерията. Американският сайт <a href="https://www.fueleconomy.gov/feg/atv-ev.shtml">fueleconomy.gov</a> (на английски) посочва около 10% загуби при зареждане. Те зависят от автомобила, от зарядното, от състоянието на батерията и от времето навън.</p>
 <p>Пример: батерията ви има 60 кВтч полезен капацитет и я зареждате от 20 на 80%. В нея влизат около 36 кВтч. С 10% загуби електромерът отчита около 40 кВтч. Плащате за 40.</p>

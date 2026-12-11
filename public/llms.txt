@@ -1,6 +1,6 @@
 # CarStamp
 
-> CarStamp is an Apple-native app for tracking a car's expenses, fuel and charging, maintenance and renewals, for iPhone, iPad, Mac and Apple Vision Pro, also available for Android phones and tablets (Android 8 or later). It is free for one car, with an optional CarStamp Pro (subscription or one-time lifetime purchase). No ads, no account, and no data collected by the developer. On the App Store: https://apps.apple.com/app/id6820775330. On Google Play: https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp.
+> CarStamp is a private car maintenance app that keeps a car's services, fuel and charging, expenses and renewals, for iPhone, iPad, Mac and Apple Vision Pro, also available for Android phones and tablets (Android 8 or later). It is free for one car, with an optional CarStamp Pro (subscription or one-time lifetime purchase). No ads, no account, and no data collected by the developer. On the App Store: https://apps.apple.com/app/id6820775330. On Google Play: https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp.
 
 Key facts:
 

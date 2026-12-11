@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6820775330">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F4EF">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14204B">
+<title>Калкулатор за разход на гориво: л/100 км и цена на пътуване</title>
+<meta name="description" content="Безплатен калкулатор за разход на гориво: л/100 км от едно зареждане, превръщане между л/100 км, км/л и mpg и колко гориво и пари трябват за пътуване.">
+<link rel="canonical" href="https://carstamp.app/bg/blog/fuel-economy-calculator/">
+<link rel="alternate" hreflang="en" href="https://carstamp.app/blog/fuel-economy-calculator/">
+<link rel="alternate" hreflang="bg" href="https://carstamp.app/bg/blog/fuel-economy-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://carstamp.app/blog/fuel-economy-calculator/">
+<link rel="icon" href="/favicon.ico?v=seal" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=seal">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=seal">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=seal">
+<link rel="stylesheet" href="/assets/site.css?v=5f85fd1fa9">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="og:site_name" content="CarStamp">
+<meta property="og:title" content="Калкулатор за разход на гориво: л/100 км, км/л и цена на пътуване">
+<meta property="og:description" content="Безплатен калкулатор за разход на гориво: л/100 км от едно зареждане, превръщане между л/100 км, км/л и mpg и колко гориво и пари трябват за пътуване.">
+<meta property="og:url" content="https://carstamp.app/bg/blog/fuel-economy-calculator/">
+<meta property="og:image" content="https://carstamp.app/assets/og-bg.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Иконата на CarStamp и началният екран на iPhone">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#article",
+      "headline": "Калкулатор за разход на гориво: л/100 км, км/л и цена на пътуване",
+      "description": "Безплатен калкулатор за разход на гориво: л/100 км от едно зареждане, превръщане между л/100 км, км/л и mpg и колко гориво и пари трябват за пътуване.",
+      "inLanguage": "bg",
+      "url": "https://carstamp.app/bg/blog/fuel-economy-calculator/",
+      "mainEntityOfPage": "https://carstamp.app/bg/blog/fuel-economy-calculator/",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "image": "https://carstamp.app/assets/og-bg.jpg",
+      "author": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "publisher": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/#blog"
+      },
+      "breadcrumb": {
+        "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#breadcrumb"
+      },
+      "mentions": [
+        {
+          "@id": "https://carstamp.app/#app"
+        }
+      ],
+      "about": {
+        "@type": "Thing",
+        "name": "Калкулатор за разход на гориво"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#tool",
+      "name": "Калкулатор за разход на гориво: л/100 км, км/л и цена на пътуване",
+      "url": "https://carstamp.app/bg/blog/fuel-economy-calculator/",
+      "inLanguage": "bg",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (in the browser)",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#article"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#faq",
+      "inLanguage": "bg",
+      "isPartOf": {
+        "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#article"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как да превърна mpg в л/100 км?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Разделете 235,215 на американските mpg или 282,481 на британските. 30 mpg (САЩ) са 7,8 л/100 км, а 30 mpg (Великобритания) са 9,4 л/100 км. Със същото деление л/100 км се превръщат обратно в mpg."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как да превърна км/л в л/100 км?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Разделете 100 на км/л: 15 км/л са 6,7 л/100 км, а 20 км/л са 5,0 л/100 км. И обратно: 100 ÷ л/100 км дава км/л."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "По-голямото или по-малкото число е по-добро?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При л/100 км по-малкото е по-добро: по-малко гориво за същото разстояние. При км/л и mpg по-голямото е по-добро: повече километри със същото гориво."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как да следя разхода автоматично?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Записвайте всяко зареждане в приложение, което смята разхода от резервоар до резервоар. CarStamp прави това на iPhone, iPad, Mac и Android, в л/100 км, км/л или mpg, включително при непълно зареждане и при зареждане с ток, и показва колко струва километърът на всеки автомобил."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://carstamp.app/bg/blog/fuel-economy-calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "CarStamp",
+          "item": "https://carstamp.app/bg/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://carstamp.app/bg/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Калкулатор за разход на гориво: л/100 км, км/л и цена на пътуване",
+          "item": "https://carstamp.app/bg/blog/fuel-economy-calculator/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Към съдържанието</a>
+<div class="stage doc-stage">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/bg/" aria-label="CarStamp, начало"><img src="/assets/brand-icon.png?v=seal" width="30" height="30" alt="">CarStamp</a>
+    <nav class="links" aria-label="Основна навигация"><ul><li><a href="/bg/#features">Възможности</a></li><li><a href="/bg/#free">Безплатно и Pro</a></li><li><a href="/bg/blog/" aria-current="page">Блог</a></li><li><a href="/bg/support/">Помощ</a></li></ul></nav>
+    <nav class="lang" aria-label="Език"><a href="/blog/fuel-economy-calculator/" hreflang="en" lang="en">EN<span class="visually-hidden"> (English)</span></a><span aria-current="true" lang="bg">BG<span class="visually-hidden"> (Български)</span></span></nav>
+    <a class="pill" href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8">Изтеглете<span class="visually-hidden"> CarStamp от App Store</span></a>
+    <details class="menu"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Меню</span></summary>
+      <nav aria-label="Основна навигация"><ul><li><a href="/bg/#features">Възможности</a></li><li><a href="/bg/#free">Безплатно и Pro</a></li><li><a href="/bg/blog/" aria-current="page">Блог</a></li><li><a href="/bg/support/">Помощ</a></li></ul></nav></details>
+  </div>
+</header>
+<main id="main">
+<div class="doc-hero">
+  <div class="wrap">
+    
+    <h1>Калкулатор за разход на гориво: л/100 км, км/л и цена на пътуване</h1>
+    <p class="lede">Изчислете реалния разход на автомобила си от едно зареждане, превърнете го във всяка мерна единица и вижте колко ще ви струва горивото за пътуване. Всичко се изчислява в браузъра ви; нищо не се изпраща и не се пази.</p>
+        <p class="doc-date"><time datetime="2026-12-11">11 декември 2026 г.</time> · Емил Георгиев, разработчикът на CarStamp</p>
+    
+  </div>
+</div>
+<div class="wrap doc-layout">
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">На тази страница</h2>
+    <ol>
+      <li><a href="#short-answer">Накратко</a></li>
+      <li><a href="#how-to-measure">Откъде да вземете числата за калкулатора?</a></li>
+      <li><a href="#conversion-table">Таблица: mpg в л/100 км</a></li>
+      <li><a href="#cost-per-mile">Колко струва един километър гориво?</a></li>
+      <li><a href="#questions">Въпроси за изчисляването на разхода</a></li>
+    </ol>
+  </nav>
+  <article class="prose">
+<div class="fe-tool" data-lang="bg">
+<form class="fe-card" id="fe-fill" data-tool="fill" novalidate>
+<h3>Разход от едно зареждане</h3><p class="fe-hint">Заредете до първото изщракване, карайте и заредете пак до първото изщракване: изминатото разстояние от първото зареждане и литрите от втората бележка.</p>
+<div class="fe-field"><label for="fe-d1">Изминато разстояние</label><div class="fe-row"><input id="fe-d1" name="fe-d1" type="text" inputmode="decimal" autocomplete="off"><select name="du" aria-label="Изминато разстояние: мерна единица"><option value="km" selected>км</option><option value="mi">мили</option></select></div></div>
+<div class="fe-field"><label for="fe-f1">Заредено гориво</label><div class="fe-row"><input id="fe-f1" name="fe-f1" type="text" inputmode="decimal" autocomplete="off"><select name="fu" aria-label="Заредено гориво: мерна единица"><option value="l" selected>литра</option><option value="usgal">американски галона</option><option value="ukgal">британски галона</option></select></div></div>
+<div class="fe-field"><label for="fe-p1">Цена за единица гориво (по избор)</label><div class="fe-row"><input id="fe-p1" name="fe-p1" type="text" inputmode="decimal" autocomplete="off"><select name="pu" aria-label="Цена за единица гориво (по избор): мерна единица"><option value="l" selected>за литър</option><option value="usgal">за американски галон</option><option value="ukgal">за британски галон</option></select></div><p class="fe-small">във всяка валута</p></div>
+<div class="fe-result" aria-live="polite"><p class="fe-res-title">Резултат</p><dl><div><dt>л/100 км</dt><dd><output name="l100" for="fe-fill">–</output></dd></div><div><dt>км/л</dt><dd><output name="kml" for="fe-fill">–</output></dd></div><div><dt>mpg (САЩ)</dt><dd><output name="mpg_us" for="fe-fill">–</output></dd></div><div><dt>mpg (Великобритания)</dt><dd><output name="mpg_uk" for="fe-fill">–</output></dd></div><div><dt>Гориво на км</dt><dd><output name="cost_km" for="fe-fill">–</output></dd></div><div><dt>Гориво на миля</dt><dd><output name="cost_mi" for="fe-fill">–</output></dd></div></dl><p class="fe-empty">Въведете числата <span class="nowrap">по-горе</span>, за да видите резултата.</p></div>
+</form>
+<form class="fe-card" id="fe-conv" data-tool="convert" novalidate>
+<h3>Превръщане на разхода</h3>
+<div class="fe-field"><label for="fe-v2">Разход</label><div class="fe-row"><input id="fe-v2" name="fe-v2" type="text" inputmode="decimal" autocomplete="off"><select name="eu" aria-label="Разход: мерна единица"><option value="l100" selected>л/100 км</option><option value="kml">км/л</option><option value="mpg_us">mpg (САЩ)</option><option value="mpg_uk">mpg (Великобритания)</option></select></div></div>
+<div class="fe-result" aria-live="polite"><p class="fe-res-title">Резултат</p><dl><div><dt>л/100 км</dt><dd><output name="l100" for="fe-conv">–</output></dd></div><div><dt>км/л</dt><dd><output name="kml" for="fe-conv">–</output></dd></div><div><dt>mpg (САЩ)</dt><dd><output name="mpg_us" for="fe-conv">–</output></dd></div><div><dt>mpg (Великобритания)</dt><dd><output name="mpg_uk" for="fe-conv">–</output></dd></div></dl><p class="fe-empty">Въведете числата <span class="nowrap">по-горе</span>, за да видите резултата.</p></div>
+</form>
+<form class="fe-card" id="fe-trip" data-tool="trip" novalidate>
+<h3>Цена на горивото за пътуване</h3>
+<div class="fe-field"><label for="fe-d3">Разстояние на пътуването</label><div class="fe-row"><input id="fe-d3" name="fe-d3" type="text" inputmode="decimal" autocomplete="off"><select name="du" aria-label="Разстояние на пътуването: мерна единица"><option value="km" selected>км</option><option value="mi">мили</option></select></div></div>
+<div class="fe-field"><label for="fe-e3">Разходът на автомобила</label><div class="fe-row"><input id="fe-e3" name="fe-e3" type="text" inputmode="decimal" autocomplete="off"><select name="eu" aria-label="Разходът на автомобила: мерна единица"><option value="l100" selected>л/100 км</option><option value="kml">км/л</option><option value="mpg_us">mpg (САЩ)</option><option value="mpg_uk">mpg (Великобритания)</option></select></div></div>
+<div class="fe-field"><label for="fe-p3">Цена за единица гориво</label><div class="fe-row"><input id="fe-p3" name="fe-p3" type="text" inputmode="decimal" autocomplete="off"><select name="pu" aria-label="Цена за единица гориво (по избор): мерна единица"><option value="l" selected>за литър</option><option value="usgal">за американски галон</option><option value="ukgal">за британски галон</option></select></div><p class="fe-small">във всяка валута</p></div>
+<div class="fe-result" aria-live="polite"><p class="fe-res-title">Резултат</p><dl><div><dt>Нужно гориво</dt><dd><output name="need" for="fe-trip">–</output></dd></div><div><dt>Цена на горивото</dt><dd><output name="cost" for="fe-trip">–</output></dd></div></dl><p class="fe-empty">Въведете числата <span class="nowrap">по-горе</span>, за да видите резултата.</p></div>
+</form>
+</div>
+<script>
+(function () {
+  var MILE_KM = 1.609344, USGAL_L = 3.785411784, UKGAL_L = 4.54609;
+  var PER_L = { usgal: USGAL_L, ukgal: UKGAL_L, l: 1 };
+  function allFromL100(l100) {
+    return { l100: l100, kml: 100 / l100, mpg_us: 100 * USGAL_L / (l100 * MILE_KM), mpg_uk: 100 * UKGAL_L / (l100 * MILE_KM) };
+  }
+  function toL100(value, unit) {
+    if (!(value > 0)) return null;
+    if (unit === 'l100') return value;
+    if (unit === 'kml') return 100 / value;
+    if (unit === 'mpg_us') return 100 * USGAL_L / (value * MILE_KM);
+    if (unit === 'mpg_uk') return 100 * UKGAL_L / (value * MILE_KM);
+    return null;
+  }
+  function fromFillup(distance, distUnit, fuel, fuelUnit) {
+    if (!(distance > 0 && fuel > 0)) return null;
+    var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+    var liters = fuel * PER_L[fuelUnit];
+    return allFromL100(liters / km * 100);
+  }
+  function trip(distance, distUnit, economy, econUnit, price, priceUnit) {
+    var l100 = toL100(economy, econUnit);
+    if (l100 === null || !(distance > 0)) return null;
+    var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+    var liters = km * l100 / 100;
+    return { liters: liters, usgal: liters / USGAL_L, ukgal: liters / UKGAL_L,
+             cost: price > 0 ? liters / PER_L[priceUnit] * price : null };
+  }
+  function num(s) {
+    s = String(s || '').trim().replace(/\s/g, '').replace(',', '.');
+    if (!/^\d*\.?\d+$|^\d+\.$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  var FE = { allFromL100: allFromL100, toL100: toL100, fromFillup: fromFillup, trip: trip, num: num };
+  if (typeof window !== 'undefined') window.FE = FE;
+  if (typeof module !== 'undefined') module.exports = FE;
+  if (typeof document === 'undefined') return;
+
+  var root = document.querySelector('.fe-tool');
+  if (!root) return;
+  var lang = root.getAttribute('data-lang') === 'bg' ? 'bg' : 'en';
+  var UNIT = lang === 'bg'
+    ? { l: 'л', usgal: 'амер. гал.', ukgal: 'брит. гал.' }
+    : { l: 'L', usgal: 'U.S. gal', ukgal: 'UK gal' };
+  function f(x, d) {
+    return new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' }).format(x);
+  }
+  function show(form, values) {
+    var any = false;
+    form.querySelectorAll('output').forEach(function (o) {
+      var v = values ? values[o.name] : null;
+      o.textContent = (v === null || v === undefined) ? '–' : v;
+      if (v !== null && v !== undefined) any = true;
+    });
+    form.classList.toggle('fe-has', any);
+  }
+  function econ(r) {
+    return { mpg_us: f(r.mpg_us, 1), mpg_uk: f(r.mpg_uk, 1), l100: f(r.l100, 1), kml: f(r.kml, 1) };
+  }
+  function update(form) {
+    var tool = form.getAttribute('data-tool'), el = form.elements;
+    if (tool === 'fill') {
+      var r = fromFillup(num(el['fe-d1'].value), el.du.value, num(el['fe-f1'].value), el.fu.value);
+      if (!r) return show(form, null);
+      var out = econ(r), p = num(el['fe-p1'].value);
+      if (p > 0) {
+        var litersPerKm = r.l100 / 100, perL = p / PER_L[el.pu.value];
+        out.cost_km = f(litersPerKm * perL, 3);
+        out.cost_mi = f(litersPerKm * MILE_KM * perL, 3);
+      }
+      return show(form, out);
+    }
+    if (tool === 'convert') {
+      var l = toL100(num(el['fe-v2'].value), el.eu.value);
+      return show(form, l === null ? null : econ(allFromL100(l)));
+    }
+    var t = trip(num(el['fe-d3'].value), el.du.value, num(el['fe-e3'].value), el.eu.value, num(el['fe-p3'].value), el.pu.value);
+    if (!t) return show(form, null);
+    var need = el.pu.value === 'l' ? f(t.liters, 1) + ' ' + UNIT.l : f(t[el.pu.value], 2) + ' ' + UNIT[el.pu.value];
+    show(form, { need: need, cost: t.cost === null ? null : f(t.cost, 2) });
+  }
+  root.querySelectorAll('form').forEach(function (form) {
+    form.addEventListener('input', function () { update(form); });
+    form.addEventListener('change', function () { update(form); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); update(form); });
+  });
+})();
+</script>
+<h2 id="short-answer">Накратко</h2>
+<p><strong>л/100 км = заредени литри ÷ изминати км × 100.</strong> <strong>км/л = км ÷ литри.</strong> <strong>mpg = мили ÷ галони.</strong> За превръщане: <strong>л/100 км = 235,215 ÷ mpg (САЩ)</strong> или 282,481 ÷ mpg (Великобритания); със същите числа л/100 км се превръщат обратно в mpg. За пътуване трябват <strong>разстояние × л/100 км ÷ 100</strong> литра; умножете ги по цената на литър и имате цената на горивото.</p>
+<h2 id="how-to-measure">Откъде да вземете числата за калкулатора?</h2>
+<p>Заредете до първото изщракване на пистолета и запишете километража. Карайте както обикновено, <span class="nowrap">най-добре</span> докато резервоарът се изпразни поне наполовина, и заредете пак до първото изщракване. Километрите от първото зареждане и литрите от втората бележка са двете числа за първия калкулатор. Средното от няколко резервоара, общите литри към общите километри, е много <span class="nowrap">по-точно</span> от един резервоар; в <a href="/bg/blog/calculate-fuel-economy/">как да изчислите реалния разход на гориво</a> ще видите и защо бордовият компютър показва друго.</p>
+<h2 id="conversion-table">Таблица: mpg в л/100 км</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="conversion-table"><table><caption class="visually-hidden">Таблица: mpg в л/100 км</caption><thead><tr><th scope="col">mpg (САЩ)</th><th scope="col">л/100 км</th><th scope="col">км/л</th><th scope="col">mpg (Великобритания)</th></tr></thead><tbody><tr><th scope="row">15</th><td data-label="л/100 км">15,7</td><td data-label="км/л">6,4</td><td data-label="mpg (Великобритания)">18,0</td></tr><tr><th scope="row">20</th><td data-label="л/100 км">11,8</td><td data-label="км/л">8,5</td><td data-label="mpg (Великобритания)">24,0</td></tr><tr><th scope="row">25</th><td data-label="л/100 км">9,4</td><td data-label="км/л">10,6</td><td data-label="mpg (Великобритания)">30,0</td></tr><tr><th scope="row">30</th><td data-label="л/100 км">7,8</td><td data-label="км/л">12,8</td><td data-label="mpg (Великобритания)">36,0</td></tr><tr><th scope="row">35</th><td data-label="л/100 км">6,7</td><td data-label="км/л">14,9</td><td data-label="mpg (Великобритания)">42,0</td></tr><tr><th scope="row">40</th><td data-label="л/100 км">5,9</td><td data-label="км/л">17,0</td><td data-label="mpg (Великобритания)">48,0</td></tr><tr><th scope="row">45</th><td data-label="л/100 км">5,2</td><td data-label="км/л">19,1</td><td data-label="mpg (Великобритания)">54,0</td></tr><tr><th scope="row">50</th><td data-label="л/100 км">4,7</td><td data-label="км/л">21,3</td><td data-label="mpg (Великобритания)">60,0</td></tr><tr><th scope="row">60</th><td data-label="л/100 км">3,9</td><td data-label="км/л">25,5</td><td data-label="mpg (Великобритания)">72,1</td></tr></tbody></table></div>
+<p>Американският и британският галон са различни: американският е 3,785411784 литра, а британският (имперският) 4,54609 литра, затова един и същ автомобил има с около 20% повече mpg във Великобритания. Една миля е 1,609344 км. Това са точни определения, затова резултатите съвпадат с официалните до последната показана цифра.</p>
+<h2 id="cost-per-mile">Колко струва един километър гориво?</h2>
+<p>Умножете разхода в л/100 км по цената на литър и разделете на 100: при 6,5 л/100 км и 1,30 € за литър горивото излиза около 8,5 цента на километър. Горивото е само част от това, което струва автомобилът; в <a href="/bg/blog/car-cost-per-mile/">колко струва един километър с автомобил</a> са добавени застраховките, поддръжката и обезценката.</p>
+<h2 id="questions">Въпроси за изчисляването на разхода</h2>
+<h3>Как да превърна mpg в л/100 км?</h3>
+<p>Разделете 235,215 на американските mpg или 282,481 на британските. 30 mpg (САЩ) са 7,8 л/100 км, а 30 mpg (Великобритания) са 9,4 л/100 км. Със същото деление л/100 км се превръщат обратно в mpg.</p>
+<h3>Как да превърна км/л в л/100 км?</h3>
+<p>Разделете 100 на км/л: 15 км/л са 6,7 л/100 км, а 20 км/л са 5,0 л/100 км. И обратно: 100 ÷ л/100 км дава км/л.</p>
+<h3><span class="nowrap">По-голямото</span> или <span class="nowrap">по-малкото</span> число е <span class="nowrap">по-добро</span>?</h3>
+<p>При л/100 км <span class="nowrap">по-малкото</span> е <span class="nowrap">по-добро</span>: <span class="nowrap">по-малко</span> гориво за същото разстояние. При км/л и mpg <span class="nowrap">по-голямото</span> е <span class="nowrap">по-добро</span>: повече километри със същото гориво.</p>
+<h3>Как да следя разхода автоматично?</h3>
+<p>Записвайте всяко зареждане в приложение, което смята разхода от резервоар до резервоар. CarStamp прави това на iPhone, iPad, Mac и Android, в л/100 км, км/л или mpg, включително при непълно зареждане и при зареждане с ток, и показва колко струва километърът на всеки автомобил.</p>
+<p class="post-note"><strong>Обща информация, а не съвет.</strong> Проверено по източниците в статията към датата <span class="nowrap">най-горе</span>. Законите, цените и сервизните интервали се променят и са различни според държавата и автомобила, затова преди да предприемете нещо, проверете ръководството на автомобила, официалния източник или попитайте механик.</p>
+<aside data-nosnippet class="get-card" aria-label="CarStamp е в App Store."><img class="get-icon" src="/apple-touch-icon.png?v=seal" width="56" height="56" alt="" loading="lazy"><div><p class="get-title">CarStamp е в App Store.</p><p class="get-line">Безплатно за един автомобил, без акаунт и без реклами. <a href="/bg/#free">Какво е безплатно</a></p></div><div class="store-stack"><a class="store-badge" href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8" rel="noopener"><img src="/assets/appstore-badge-bg.svg" width="150" height="50" alt="Изтеглете от App Store"></a><p class="also-android">Има и за Android: <a href="https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp&amp;hl=bg&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dblog" rel="noopener">Google Play</a></p></div></aside>
+<aside data-nosnippet class="get-card" aria-label="CarStamp е в Google Play."><img class="get-icon" src="/apple-touch-icon.png?v=seal" width="56" height="56" alt="" loading="lazy"><div><p class="get-title">CarStamp е в Google Play.</p><p class="get-line">За телефони и таблети с Android. Безплатно за един автомобил. <a href="/bg/android/">CarStamp за Android</a></p></div><div class="store-stack"><a class="store-badge play-badge play-bg" href="https://play.google.com/store/apps/details?id=net.egeorgiev.carstamp&amp;hl=bg&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dblog" rel="noopener"><img src="/assets/googleplay-badge-bg.png" width="168" height="65" alt="Изтеглете от Google Play"></a><p class="also-android">Има и за <a href="/bg/">iPhone, iPad, Mac и Apple Vision Pro</a>: <a href="https://apps.apple.com/app/id6820775330?pt=122175632&amp;ct=blog&amp;mt=8" rel="noopener">App Store</a></p></div></aside>
+  </article>
+</div>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/bg/" aria-label="CarStamp, начало"><img src="/assets/brand-icon.png?v=seal" width="30" height="30" alt="">CarStamp</a>
+      <nav aria-label="Сайт"><ul><li><a href="/bg/#features">Възможности</a></li><li><a href="/bg/#free">Безплатно и Pro</a></li><li><a href="/bg/#faq">Въпроси</a></li><li><a href="/bg/blog/">Блог</a></li><li><a href="/bg/support/">Помощ</a></li><li><a href="/bg/press/">За медиите</a></li><li><a href="/bg/privacy/">Поверителност</a></li><li><a href="/bg/privacy/android/">Поверителност (Android)</a></li><li><a href="/bg/android/">CarStamp за Android</a></li><li><a href="/llms.txt" type="text/plain">llms.txt</a></li></ul></nav>
+      <nav class="lang" aria-label="Език (долу)"><a href="/blog/fuel-economy-calculator/" hreflang="en" lang="en">EN<span class="visually-hidden"> (English)</span></a><span aria-current="true" lang="bg">BG<span class="visually-hidden"> (Български)</span></span></nav>
+    </div>
+    <p>CarStamp е създадено от независим разработчик. Сайтът не използва бисквитки, нито статистика за посещенията, и не зарежда нищо от други сайтове.</p><p>Apple, логото на Apple, App Store, iCloud, iPhone, iPad, Mac и Apple Vision Pro са търговски марки на Apple Inc., регистрирани в САЩ и в други държави и региони. Google Play е търговска марка на Google LLC. Имената на другите приложения са търговски марки на съответните им притежатели.</p><p>© 2026 Емил Георгиев</p>
+  </div>
+</footer>
+</body>
+</html>

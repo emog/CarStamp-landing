@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=seal">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=seal">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=seal">
-<link rel="stylesheet" href="/assets/site.css?v=bdaedbe57f">
+<link rel="stylesheet" href="/assets/site.css?v=5f85fd1fa9">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-12-08">
 <meta property="og:site_name" content="CarStamp">
@@ -45,7 +45,7 @@
       "url": "https://carstamp.app/blog/ev-vs-gas-car/",
       "mainEntityOfPage": "https://carstamp.app/blog/ev-vs-gas-car/",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-11",
       "image": "https://carstamp.app/assets/og/blog-ev-vs-gas-car-en.jpg",
       "author": {
         "@type": "Person",
@@ -77,6 +77,32 @@
       "about": {
         "@type": "Thing",
         "name": "EV vs gas car costs"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://carstamp.app/blog/ev-vs-gas-car/#tool",
+      "name": "EV vs Gas Car: An Honest Cost Comparison",
+      "url": "https://carstamp.app/blog/ev-vs-gas-car/",
+      "inLanguage": "en",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (in the browser)",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://carstamp.app/#developer",
+        "name": "Emil Georgiev",
+        "jobTitle": "Developer of CarStamp",
+        "description": "Independent developer of CarStamp, a private car log for iPhone, iPad, Mac, Apple Vision Pro and Android.",
+        "url": "https://carstamp.app/"
+      },
+      "isPartOf": {
+        "@id": "https://carstamp.app/blog/ev-vs-gas-car/#article"
       }
     },
     {
@@ -200,7 +226,7 @@
     
     <h1>EV vs Gas Car: An Honest Cost Comparison</h1>
     <p class="lede">An electric car is cheap to run and expensive to buy, and a gas car is the other way around. Which one costs you less depends on where you can charge, how far you drive and how long you keep the car. Here are the numbers, so you can work it out for yourself.</p>
-        <p class="doc-date"><time datetime="2026-12-08">December 8, 2026</time> · Updated <time datetime="2026-12-10">December 10, 2026</time> · by Emil Georgiev, the developer of CarStamp</p>
+        <p class="doc-date"><time datetime="2026-12-08">December 8, 2026</time> · Updated <time datetime="2026-12-11">December 11, 2026</time> · by Emil Georgiev, the developer of CarStamp</p>
     
   </div>
 </div>
@@ -209,6 +235,7 @@
     <h2 id="toc-title">On this page</h2>
     <ol>
       <li><a href="#short-answer">The short answer</a></li>
+      <li><a href="#calculator">EV vs gas calculator: when does an EV pay back?</a></li>
       <li><a href="#purchase">Is an electric car more expensive to buy?</a></li>
       <li><a href="#running-cost">How much does an EV cost per 100 miles compared with a gas car?</a></li>
       <li><a href="#maintenance">Is an EV cheaper to maintain?</a></li>
@@ -228,6 +255,130 @@
 <h2 id="short-answer">The short answer</h2>
 <p><strong>Charged at home, an EV costs far less per mile than gas: about $6.70 per 100 miles at the U.S. average of 18 cents per kWh, against about $11.70 for a 30 mpg gas car at $3.50 a gallon.</strong> On public rapid chargers alone, the EV can cost more than the gas car. The EV also usually costs more to buy, insure and register, and loses value faster, so it pays off when you <strong>charge at home, drive a lot and keep the car for years</strong>. A hybrid is often the cheapest choice overall.</p>
 <p>Every figure below is dated. Where a price is an example rather than a published average, it says so.</p>
+<h2 id="calculator">EV vs gas calculator: when does an EV pay back?</h2>
+<div class="fe-tool" data-lang="en" data-kind="ev">
+<form class="fe-card" id="ev-break" data-tool="break_even" novalidate>
+<h3>EV vs gas: running costs and <span class="nowrap">break-even</span></h3><p class="fe-hint">Start from your own numbers: the example is the one worked through in this article.</p>
+<div class="fe-field"><label for="be-d">Distance per year</label><div class="fe-row"><input id="be-d" name="be-d" type="text" inputmode="decimal" autocomplete="off" value="12000"><select name="du" aria-label="Distance per year: unit"><option value="mi" selected>miles</option><option value="km">km</option></select></div></div>
+<div class="fe-field"><label for="be-g">Gas car's fuel economy</label><div class="fe-row"><input id="be-g" name="be-g" type="text" inputmode="decimal" autocomplete="off" value="30"><select name="gu" aria-label="Gas car's fuel economy: unit"><option value="mpg_us" selected>mpg (US)</option><option value="mpg_uk">mpg (UK)</option><option value="l100">L/100 km</option><option value="kml">km/L</option></select></div></div>
+<div class="fe-field"><label for="be-f">Fuel price</label><div class="fe-row"><input id="be-f" name="be-f" type="text" inputmode="decimal" autocomplete="off" value="3.50"><select name="fu" aria-label="Fuel price: unit"><option value="usgal" selected>per U.S. gallon</option><option value="ukgal">per UK gallon</option><option value="l">per liter</option></select></div><p class="fe-small">in any currency</p></div>
+<div class="fe-field"><label for="be-e">EV's energy use (at the wall)</label><div class="fe-row"><input id="be-e" name="be-e" type="text" inputmode="decimal" autocomplete="off" value="37"><select name="eu" aria-label="EV's energy use (at the wall): unit"><option value="kwh100mi" selected>kWh/100 mi</option><option value="mikwh">mi/kWh</option><option value="kwh100km">kWh/100 km</option><option value="kmkwh">km/kWh</option></select></div></div>
+<div class="fe-field"><label for="be-h">Home price per kWh</label><div class="fe-row fe-row-single"><input id="be-h" name="be-h" type="text" inputmode="decimal" autocomplete="off" value="0.1817"></div></div>
+<div class="fe-field"><label for="be-p">Public charger price per kWh</label><div class="fe-row fe-row-single"><input id="be-p" name="be-p" type="text" inputmode="decimal" autocomplete="off" value="0.48"></div></div>
+<div class="fe-field"><label for="be-s">Share charged at home (%)</label><div class="fe-row fe-row-single"><input id="be-s" name="be-s" type="text" inputmode="decimal" autocomplete="off" value="90"></div></div>
+<div class="fe-field"><label for="be-o">Other savings per year (optional)</label><div class="fe-row fe-row-single"><input id="be-o" name="be-o" type="text" inputmode="decimal" autocomplete="off" value="225"></div><p class="fe-small">maintenance, taxes or fees the EV saves</p></div>
+<div class="fe-field"><label for="be-x">How much more the EV costs to buy</label><div class="fe-row fe-row-single"><input id="be-x" name="be-x" type="text" inputmode="decimal" autocomplete="off" value="8000"></div></div>
+<div class="fe-result" aria-live="polite"><p class="fe-res-title">Result</p><dl><div><dt>Gas car, fuel per year</dt><dd><output name="gas_year" for="ev-break">–</output></dd></div><div><dt>EV, charging per year</dt><dd><output name="ev_year" for="ev-break">–</output></dd></div><div><dt>Saved per year</dt><dd><output name="saving" for="ev-break">–</output></dd></div><div><dt>Years to break even</dt><dd><output name="years" for="ev-break">–</output></dd></div></dl><p class="fe-empty">Enter numbers above to see the result.</p></div>
+</form>
+</div>
+<script>
+(function () {
+  var MILE_KM = 1.609344, USGAL_L = 3.785411784, UKGAL_L = 4.54609, LOSS = 0.9;
+  var PER_L = { usgal: USGAL_L, ukgal: UKGAL_L, l: 1 };
+  function toL100(value, unit) {
+    if (!(value > 0)) return null;
+    if (unit === 'l100') return value;
+    if (unit === 'kml') return 100 / value;
+    if (unit === 'mpg_us') return 100 * USGAL_L / (value * MILE_KM);
+    if (unit === 'mpg_uk') return 100 * UKGAL_L / (value * MILE_KM);
+    return null;
+  }
+  function kwhPerKm(value, unit, source) {
+    if (!(value > 0)) return null;
+    var e = unit === 'kwh100mi' ? value / 100 / MILE_KM : unit === 'kwh100km' ? value / 100 :
+            unit === 'mikwh' ? 1 / (value * MILE_KM) : unit === 'kmkwh' ? 1 / value : null;
+    if (e === null) return null;
+    return source === 'car' ? e / LOSS : e;
+  }
+  function charging(value, unit, source, home, pub, share, distance, distUnit) {
+    var e = kwhPerKm(value, unit, source);
+    if (e === null) return null;
+    var out = { kwh100mi: e * 100 * MILE_KM, kwh100km: e * 100 };
+    share = (share >= 0) ? Math.min(Math.max(share, 0), 100) / 100 : 1;
+    var hasH = home > 0, hasP = pub > 0;
+    if (!hasH && !hasP) return out;
+    if (hasH) { out.home_100mi = e * 100 * MILE_KM * home; out.home_100km = e * 100 * home; }
+    if (hasP) { out.public_100mi = e * 100 * MILE_KM * pub; out.public_100km = e * 100 * pub; }
+    var mix = (hasH && hasP) ? share * home + (1 - share) * pub : (hasH ? home : pub);
+    out.mix_100mi = e * 100 * MILE_KM * mix;
+    out.mix_100km = e * 100 * mix;
+    if (distance > 0) {
+      var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+      out.kwh_year = e * km;
+      out.mix_year = e * km * mix;
+    }
+    return out;
+  }
+  function breakEven(distance, distUnit, gasValue, gasUnit, fuelPrice, fuelUnit, evValue, evUnit, home, pub, share, other, extra) {
+    var l100 = toL100(gasValue, gasUnit), e = kwhPerKm(evValue, evUnit, 'wall');
+    if (l100 === null || e === null || !(distance > 0) || !(fuelPrice > 0)) return null;
+    var km = distance * (distUnit === 'mi' ? MILE_KM : 1);
+    var gasYear = km * l100 / 100 / PER_L[fuelUnit] * fuelPrice;
+    share = Math.min(Math.max(share >= 0 ? share : 0, 0), 100) / 100;
+    var price;
+    if (home > 0 && pub > 0) price = share * home + (1 - share) * pub;
+    else if (home > 0 || pub > 0) price = home > 0 ? home : pub;
+    else return null;
+    var kwh = e * km, evYear = kwh * price;
+    var saving = gasYear - evYear + (other > 0 ? other : 0);
+    var years = (extra > 0 && saving > 0) ? extra / saving : null;
+    return { gas_year: gasYear, ev_year: evYear, kwh_year: kwh, saving: saving, years: years };
+  }
+  function num(s) {
+    s = String(s || '').trim().replace(/\s/g, '').replace(',', '.');
+    if (!/^\d*\.?\d+$|^\d+\.$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  var EV = { kwhPerKm: kwhPerKm, charging: charging, breakEven: breakEven, num: num };
+  if (typeof window !== 'undefined') window.EV = EV;
+  if (typeof module !== 'undefined') module.exports = EV;
+  if (typeof document === 'undefined') return;
+
+  var root = document.querySelector('.fe-tool[data-kind="ev"]');
+  if (!root) return;
+  var lang = root.getAttribute('data-lang') === 'bg' ? 'bg' : 'en';
+  var T = lang === 'bg' ? { never: 'Не се изплаща от разходите за път', years: 'години' } : { never: 'Never, on running costs', years: 'years' };
+  function f(x, d) {
+    return new Intl.NumberFormat(lang === 'bg' ? 'bg-BG' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' }).format(x);
+  }
+  function show(form, values) {
+    var any = false;
+    form.querySelectorAll('output').forEach(function (o) {
+      var v = values ? values[o.name] : null;
+      o.textContent = (v === null || v === undefined) ? '–' : v;
+      if (v !== null && v !== undefined) any = true;
+    });
+    form.classList.toggle('fe-has', any);
+  }
+  function v(el, name) { return num(el[name].value); }
+  function update(form) {
+    var el = form.elements;
+    if (form.getAttribute('data-tool') === 'charging') {
+      var s = el['ev-s'].value.trim() === '' ? -1 : v(el, 'ev-s');
+      var r = charging(v(el, 'ev-e'), el.eu.value, el.src.value, v(el, 'ev-h'), v(el, 'ev-p'), s, v(el, 'ev-d'), el.du.value);
+      if (!r || r.mix_100km === undefined) return show(form, null);
+      var o = {};
+      ['home_100mi', 'home_100km', 'public_100mi', 'public_100km', 'mix_100mi', 'mix_100km'].forEach(function (k) {
+        if (r[k] !== undefined) o[k] = f(r[k], 2);
+      });
+      if (r.kwh_year !== undefined) { o.kwh_year = f(Math.round(r.kwh_year), 0); o.mix_year = f(Math.round(r.mix_year), 0); }
+      return show(form, o);
+    }
+    var b = breakEven(v(el, 'be-d'), el.du.value, v(el, 'be-g'), el.gu.value, v(el, 'be-f'), el.fu.value,
+                      v(el, 'be-e'), el.eu.value, v(el, 'be-h'), v(el, 'be-p'), v(el, 'be-s'), v(el, 'be-o'), v(el, 'be-x'));
+    if (!b) return show(form, null);
+    var x = v(el, 'be-x');
+    show(form, { gas_year: f(Math.round(b.gas_year), 0), ev_year: f(Math.round(b.ev_year), 0), saving: f(Math.round(b.saving), 0),
+                 years: b.years !== null ? f(b.years, 1) + ' ' + T.years : (x > 0 ? T.never : null) });
+  }
+  root.querySelectorAll('form').forEach(function (form) {
+    form.addEventListener('input', function () { update(form); });
+    form.addEventListener('change', function () { update(form); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); update(form); });
+    update(form);
+  });
+})();
+</script>
 <h2 id="purchase">Is an electric car more expensive to buy?</h2>
 <p>Usually, yes. A new EV still costs more than a comparable gas or hybrid model, though the gap has narrowed with cheaper small EVs. In the U.S., the federal clean vehicle credits (up to $7,500 new, $4,000 used) ended for cars acquired after September 30, 2025, according to the <a href="https://www.irs.gov/clean-vehicle-tax-credits">IRS</a>. Some states and utilities still offer rebates, so check yours.</p>
 <p>Elsewhere, as of December 2026:</p>
