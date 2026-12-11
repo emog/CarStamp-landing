@@ -52,7 +52,7 @@ Key facts:
 - [CarStamp за Android](https://carstamp.app/bg/android/): the Android page in Bulgarian
 - [Поверителност на CarStamp за Android](https://carstamp.app/bg/privacy/android/): the Android privacy policy in Bulgarian
 - [Помощ](https://carstamp.app/bg/support/): support (help) in Bulgarian
-- [Car maintenance and fuel log apps for iPhone compared](https://carstamp.app/blog/best-car-maintenance-apps-iphone/): eight apps compared on iPad and Mac apps, account and App Store privacy labels
+- [Car maintenance and fuel log apps for iPhone compared](https://carstamp.app/blog/best-car-maintenance-apps-iphone/): CarStamp and seven other iPhone apps on iPad, Mac, account and App Store privacy label. CarStamp is the only one built for the Mac; it also needs no account and collects no data
 - [Приложения за поддръжка и разходи за автомобила](https://carstamp.app/bg/blog/best-car-maintenance-apps-iphone/): the comparison in Bulgarian
 - [aCar for iPhone](https://carstamp.app/blog/acar-for-iphone/): aCar is Android only; how to move aCar's CSV export into CarStamp on iPhone
 - [aCar за iPhone](https://carstamp.app/bg/blog/acar-for-iphone/): the aCar guide in Bulgarian

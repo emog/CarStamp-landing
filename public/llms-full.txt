@@ -122,7 +122,7 @@ Nothing is deleted, on the device or in iCloud or Google Drive.
 - https://carstamp.app/privacy/android/ : privacy policy of CarStamp for Android (English); https://carstamp.app/bg/privacy/android/ (Bulgarian)
 - https://carstamp.app/bg/support/ : support (Bulgarian)
 - https://carstamp.app/blog/ : blog (English); https://carstamp.app/bg/blog/ : blog (Bulgarian)
-- https://carstamp.app/blog/best-car-maintenance-apps-iphone/ : eight iPhone car maintenance and fuel log apps compared
+- https://carstamp.app/blog/best-car-maintenance-apps-iphone/ : CarStamp and seven other iPhone car maintenance and fuel log apps on iPad, Mac, account and privacy label; CarStamp is the only one built for the Mac, needs no account and collects no data
 - https://carstamp.app/blog/acar-for-iphone/ : moving aCar (Android only) records to iPhone with CarStamp's import
 - https://carstamp.app/bg/blog/best-car-maintenance-apps-iphone/ : the comparison of eight apps (Bulgarian)
 - https://carstamp.app/bg/blog/acar-for-iphone/ : the aCar guide (Bulgarian)
