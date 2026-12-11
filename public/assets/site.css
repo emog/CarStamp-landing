@@ -725,3 +725,15 @@ article.prose{container-type:inline-size}
 .plat-shots figcaption{margin-top:8px;font-size:14px;color:var(--muted);text-align:center}
 .plat-note{font-size:14px;color:var(--muted);margin:0 0 8px}
 @media (max-width:640px){.plat-shots{grid-template-columns:1fr}}
+
+/* The YouTube walkthrough: a still that links to YouTube (nothing loads from YouTube here) */
+.video-link{margin:22px 0 10px;max-width:640px}
+.video-link>a{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.video-link img{display:block;width:100%;height:auto}
+.video-play{position:absolute;right:5%;bottom:7%;width:68px;height:48px;border-radius:12px;background:rgba(20,20,20,.78);transition:background .15s}
+.video-play::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+.video-link>a:hover .video-play,.video-link>a:focus-visible .video-play{background:#c4302b}
+.video-link figcaption{margin-top:8px;font-size:15px;color:var(--muted)}
+.video-transcript{margin:0 0 18px;max-width:44em}
+.video-transcript summary{cursor:pointer;font-weight:600}
+.video-transcript p{margin:10px 0}
