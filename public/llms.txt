@@ -26,7 +26,7 @@ Key facts:
 - Documents: any number, each with name, type, expiry date and reminders. Pages (photos or scans) for one document, up to 2 pages.
 - Logging from quick actions on the app icon (and the Dock on Mac); scanning the odometer with the camera on iPhone, iPad and Android; import from Fuelio, Drivvo, Fuelly, aCar, Road Trip and CSV.
 - Overview, history with search, basic Insights (spending for this year and last, cost per km, average fuel use).
-- Backup and restore (the backup holds everything), CSV export of every record (with invoices, part brands, where each part was bought and work done by the owner), and Hand Over to New Owner (the car's history as a file).
+- Backup and restore (the backup holds everything), CSV export of everything (one zip file: a spreadsheet for each kind of record, plus the receipts, photos and other attached files), and Hand Over to New Owner (the car's history as a file).
 - Receipt reading allowance: 10 reads. Odometer reading allowance: 10 reads.
 
 ## CarStamp Pro adds
