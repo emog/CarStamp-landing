@@ -180,7 +180,7 @@ a:hover{text-decoration-thickness:2px}
 /* ---------- sections ---------- */
 .section{padding:84px 0}
 .band{background:var(--band)}
-.band a,.band .kicker,.real .kicker{color:var(--acc-band)}
+.band a,.band .kicker,.real a,.real .kicker{color:var(--acc-band)}
 code a{color:var(--acc-band)}
 .section h2{font-family:var(--display);font-size:clamp(30px,3.4vw,40px);line-height:1.1;letter-spacing:-.025em;font-weight:720;text-wrap:balance}
 .lede{color:var(--muted);font-size:18px;margin-top:10px;max-width:40em}
@@ -312,6 +312,15 @@ code a{color:var(--acc-band)}
 .table-scroll tbody tr:last-child>*{border-bottom:0}
 /* The first column (what each row is about) stays in view while a wide table scrolls sideways on a phone. */
 .table-scroll tr>:first-child{position:sticky;left:0;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--line)}
+.table-w350 table{min-width:0}
+.table-w440 table{min-width:440px}
+.table-w540 table{min-width:540px}
+/* Shown only while the table under it is wider than the screen. */
+.prose .swipe{display:none;font-size:14px;color:var(--muted);margin:0 0 8px}
+@media (max-width:480px){.prose .swipe-w440{display:block}}
+@media (max-width:580px){.prose .swipe-w540{display:block}}
+@media (max-width:680px){.prose .swipe-w640{display:block}}
+@media (max-width:480px){.table-scroll th,.table-scroll td{padding:10px}.table-scroll thead th{letter-spacing:0}}
 .table-fit table{min-width:0}
 .table-fit td{overflow-wrap:anywhere}
 .table-fit tr>:first-child{position:static;box-shadow:none;width:34%}
@@ -719,8 +728,9 @@ article.prose{container-type:inline-size}
 }
 
 /* The iPad and Mac pages: four real screenshots, two by two (one column on a phone) */
-.plat-shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0 6px}
+.plat-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0 6px}
 .plat-shots figure{margin:0}
+.plat-shots figure:first-child{grid-column:1/-1}
 .plat-shots img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .plat-shots figcaption{margin-top:8px;font-size:14px;color:var(--muted);text-align:center}
 .plat-note{font-size:14px;color:var(--muted);margin:0 0 8px}

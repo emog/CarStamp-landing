@@ -35,7 +35,11 @@ function isBlockedPath(pathname) {
   return false;
 }
 
-function cacheControlFor(pathname) {
+function cacheControlFor(pathname, search) {
+  // The stylesheet's address carries a content tag (?v=), so a new version is a new address.
+  if (/\.css$/i.test(pathname) && /[?&]v=/.test(search)) {
+    return 'public, max-age=31536000, immutable';
+  }
   if (IMG_EXT.test(pathname) || FONT_EXT.test(pathname)) {
     return 'public, max-age=31536000, immutable';
   }
@@ -79,7 +83,7 @@ export default {
     }
     // The workers.dev preview address stays out of search indexes.
     if (url.hostname.endsWith('.workers.dev')) headers.set('X-Robots-Tag', 'noindex');
-    const cacheControl = cacheControlFor(url.pathname);
+    const cacheControl = cacheControlFor(url.pathname, url.search);
     if (cacheControl && response.status === 200) {
       headers.set('Cache-Control', cacheControl);
     }
